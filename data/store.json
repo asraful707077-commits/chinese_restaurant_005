@@ -1,0 +1,3377 @@
+{
+  "settings": {
+    "name": "Sù Yán",
+    "chineseName": "素言",
+    "tagline": "Contemporary Jiangnan & Tea-House Gastronomy",
+    "email": "concierge@suyandining.com",
+    "phone": "+1 (415) 555-0194",
+    "address": "428 Waverly Courtyard, Jackson Square",
+    "city": "San Francisco, CA 94111",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "taxRate": 0.08625,
+    "deliveryFee": 8,
+    "freeDeliveryThreshold": 85,
+    "deliveryEnabled": true,
+    "pickupEnabled": true,
+    "reservationsEnabled": true,
+    "openingHours": [
+      {
+        "day": "Tuesday – Thursday",
+        "hours": "11:30 AM – 2:30 PM · 5:00 PM – 10:00 PM"
+      },
+      {
+        "day": "Friday – Saturday",
+        "hours": "11:30 AM – 3:00 PM · 5:00 PM – 11:00 PM"
+      },
+      {
+        "day": "Sunday",
+        "hours": "10:30 AM – 3:00 PM · 5:00 PM – 9:30 PM"
+      },
+      {
+        "day": "Monday",
+        "hours": "Closed for broth curing & tea sourcing"
+      }
+    ],
+    "autoStockAvailability": true,
+    "loyaltyPointsPerDollar": 2,
+    "paymentMethods": {
+      "card": true,
+      "applePay": true,
+      "payAtPickup": true
+    }
+  },
+  "categories": [
+    {
+      "id": "cat-starters",
+      "name": "Signature Starters",
+      "chineseName": "雅序前菜",
+      "slug": "signature-starters",
+      "description": "Chilled botanicals, aged vinegars, and delicate cold-smoked plates to awaken the palate.",
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-soups",
+      "name": "Traditional Soups",
+      "chineseName": "古法炖汤",
+      "slug": "traditional-soups",
+      "description": "Double-boiled earthenware broths clarified patiently over twelve hours.",
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-dumplings",
+      "name": "Handmade Dumplings",
+      "chineseName": "手作点心",
+      "slug": "handmade-dumplings",
+      "description": "Eighteen-pleat silk wrappers rolled to order and steamed in cedar baskets.",
+      "sortOrder": 3
+    },
+    {
+      "id": "cat-noodles",
+      "name": "Wok-Fried Noodles",
+      "chineseName": "手拉面点",
+      "slug": "wok-fried-noodles",
+      "description": "Stone-milled wheat ribbons blistered with scallion oil, sesame, and black vinegar.",
+      "sortOrder": 4
+    },
+    {
+      "id": "cat-rice",
+      "name": "Signature Fried Rice",
+      "chineseName": "铁釜炒饭",
+      "slug": "signature-fried-rice",
+      "description": "High-flame heirloom jasmine rice infused with cured aromatics and smoky wok hei.",
+      "sortOrder": 5
+    },
+    {
+      "id": "cat-chicken",
+      "name": "Chinese Chicken",
+      "chineseName": "江南禽肴",
+      "slug": "chinese-chicken",
+      "description": "Pasture-raised heritage poultry poached, tea-smoked, or wok-glazed in Shaoxing.",
+      "sortOrder": 6
+    },
+    {
+      "id": "cat-beef",
+      "name": "Premium Beef",
+      "chineseName": "御选和牛",
+      "slug": "premium-beef",
+      "description": "Dry-aged cuts paired with black peppercorn, preserved plum, and wild fungi.",
+      "sortOrder": 7
+    },
+    {
+      "id": "cat-seafood",
+      "name": "Seafood Selection",
+      "chineseName": "东海至鲜",
+      "slug": "seafood-selection",
+      "description": "Day-boat Pacific crab, jade abalone, and steamed line-caught sea bass.",
+      "sortOrder": 8
+    },
+    {
+      "id": "cat-vegetarian",
+      "name": "Vegetarian Collection",
+      "chineseName": "清欢时蔬",
+      "slug": "vegetarian-collection",
+      "description": "Monastic Suzhou vegetable craft elevating heirloom tofu, bamboo, and morels.",
+      "sortOrder": 9
+    },
+    {
+      "id": "cat-chef",
+      "name": "Chef's Signature",
+      "chineseName": "主厨臻选",
+      "slug": "chefs-signature",
+      "description": "House-defining dishes shaped by four generations of Hangzhou culinary memory.",
+      "sortOrder": 10
+    },
+    {
+      "id": "cat-desserts",
+      "name": "Desserts",
+      "chineseName": "清甜收尾",
+      "slug": "desserts",
+      "description": "Osmanthus jellies, roasted sesame confections, and chilled almond creams.",
+      "sortOrder": 11
+    },
+    {
+      "id": "cat-beverages",
+      "name": "Beverages",
+      "chineseName": "茗茶佳酿",
+      "slug": "beverages",
+      "description": "Single-mountain Wuyi oolongs, cold-brewed Dragon Well, and botanical tonics.",
+      "sortOrder": 12
+    }
+  ],
+  "products": [
+    {
+      "id": "dish-tea-duck",
+      "categoryId": "cat-chef",
+      "name": "Jasmine Tea-Smoked Duck",
+      "chineseName": "茉莉茶熏鸭",
+      "description": "48-hour air-dried Sonoma duck breast smoked over Fuzhou jasmine leaves and camphor wood, served with charred scallion oil, plum blossom reduction, and lotus crisp.",
+      "story": "Our founding dish balances crisp mahogany lacquer with a whisper of wild floral smoke—carved tableside in the evening and served chilled for midday tea.",
+      "price": 54,
+      "imageUrl": "/src/assets/images/dish_tea_duck_1797610725811.jpg",
+      "accentHue": "#7A3E2E",
+      "ingredients": [
+        "Sonoma Duck Breast",
+        "Fuzhou Jasmine Tea",
+        "Aged Chinkiang Vinegar",
+        "Smoked Plum",
+        "Lotus Root",
+        "Charred Scallion"
+      ],
+      "dietaryTags": [
+        "Signature",
+        "Chef Special",
+        "Popular"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": true,
+      "prepMinutes": 26,
+      "servingNote": "Served for two · Pairs with roasted Da Hong Pao",
+      "customizations": [
+        {
+          "name": "Portion",
+          "required": true,
+          "options": [
+            {
+              "label": "Half Duck Breast",
+              "priceDelta": 0
+            },
+            {
+              "label": "Whole Tableside Duck",
+              "priceDelta": 48
+            }
+          ]
+        },
+        {
+          "name": "Accompaniments",
+          "required": false,
+          "options": [
+            {
+              "label": "Extra Mandarin Pancakes",
+              "priceDelta": 6
+            },
+            {
+              "label": "House Plum Jam Jar",
+              "priceDelta": 9
+            }
+          ]
+        }
+      ],
+      "salesCount": 184,
+      "costPrice": 18.36
+    },
+    {
+      "id": "dish-crab-xlb",
+      "categoryId": "cat-dumplings",
+      "name": "Golden Crab Roe Xiaolongbao",
+      "chineseName": "蟹粉小笼包",
+      "description": "Six whisper-thin hand-pleated soup dumplings filled with heritage pork, sweet Dungeness crab roe, and twelve-hour Shaoxing gelatin broth.",
+      "story": "Each wrapper is rolled to 5 grams with eighteen even pleats so the golden broth lifts cleanly without tearing.",
+      "price": 24,
+      "imageUrl": "/src/assets/images/dish_soup_dumplings_1797610725174.jpg",
+      "accentHue": "#B78442",
+      "ingredients": [
+        "Dungeness Crab Roe",
+        "Heritage Pork Shoulder",
+        "Young Ginger",
+        "Shaoxing Wine",
+        "Unbleached Wheat Flour"
+      ],
+      "dietaryTags": [
+        "Signature",
+        "Shellfish",
+        "Popular"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": true,
+      "prepMinutes": 14,
+      "servingNote": "6 pieces · Served with aged black vinegar & ginger threads",
+      "customizations": [
+        {
+          "name": "Basket Size",
+          "required": true,
+          "options": [
+            {
+              "label": "Standard (6 pcs)",
+              "priceDelta": 0
+            },
+            {
+              "label": "Sharing (10 pcs)",
+              "priceDelta": 14
+            }
+          ]
+        },
+        {
+          "name": "Dipping Oil",
+          "required": false,
+          "options": [
+            {
+              "label": "House Ginger Vinegar",
+              "priceDelta": 0
+            },
+            {
+              "label": "Roasted Chili Crisp",
+              "priceDelta": 2
+            }
+          ]
+        }
+      ],
+      "salesCount": 262,
+      "costPrice": 8.16
+    },
+    {
+      "id": "dish-silk-noodles",
+      "categoryId": "cat-noodles",
+      "name": "Sesame & Black Vinegar Silk Noodles",
+      "chineseName": "香醋麻酱手拉面",
+      "description": "Hand-pulled wheat ribbons glossed in toasted white sesame, aged Zhenjiang black vinegar, crispy golden shallots, braised wild shiitake, and emerald micro-cilantro.",
+      "story": "Pulled fresh every two hours before service and dressed while steaming so every strand captures the nutty emulsion.",
+      "price": 22,
+      "imageUrl": "/src/assets/images/dish_hand_noodles_1797610725799.jpg",
+      "accentHue": "#4F6659",
+      "ingredients": [
+        "Hand-Pulled Wheat Noodles",
+        "Toasted White Sesame",
+        "Aged Black Vinegar",
+        "Wild Shiitake",
+        "Crispy Shallot",
+        "Chili Oil"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Popular"
+      ],
+      "spiceLevel": 1,
+      "available": true,
+      "featured": true,
+      "prepMinutes": 12,
+      "servingNote": "Served warm or chilled by request",
+      "customizations": [
+        {
+          "name": "Spice Level",
+          "required": true,
+          "options": [
+            {
+              "label": "No Heat",
+              "priceDelta": 0
+            },
+            {
+              "label": "Mild Warmth",
+              "priceDelta": 0
+            },
+            {
+              "label": "Sichuan Tingle",
+              "priceDelta": 1
+            }
+          ]
+        },
+        {
+          "name": "Add Protein",
+          "required": false,
+          "options": [
+            {
+              "label": "Soft Tea-Smoked Egg",
+              "priceDelta": 4
+            },
+            {
+              "label": "Braised Pork Ragù",
+              "priceDelta": 8
+            }
+          ]
+        }
+      ],
+      "salesCount": 215,
+      "costPrice": 7.48
+    },
+    {
+      "id": "dish-lotus-broth",
+      "categoryId": "cat-soups",
+      "name": "Clear Lotus & Wild Shrimp Consommé",
+      "chineseName": "莲藕清炖海虾汤",
+      "description": "Crystal-clear double-boiled broth steeped with winter lotus root, Ningxia goji berries, poached white shrimp, and fragrant white pepper.",
+      "story": "Slow-simmered for ten hours inside sealed clay vessels to preserve purity, aroma, and restorative mineral warmth.",
+      "price": 26,
+      "imageUrl": "/src/assets/images/hero_suyan_table_1797610723717.jpg",
+      "accentHue": "#658074",
+      "ingredients": [
+        "Wild White Shrimp",
+        "Winter Lotus Root",
+        "Goji Berry",
+        "Old Ginger",
+        "Spring Water"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Shellfish",
+        "Seasonal"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": true,
+      "prepMinutes": 15,
+      "servingNote": "Served in warmed celadon tureen",
+      "customizations": [
+        {
+          "name": "Vessel",
+          "required": true,
+          "options": [
+            {
+              "label": "Individual Bowl",
+              "priceDelta": 0
+            },
+            {
+              "label": "Table Tureen (Serves 3–4)",
+              "priceDelta": 32
+            }
+          ]
+        }
+      ],
+      "salesCount": 129,
+      "costPrice": 8.84
+    },
+    {
+      "id": "dish-woodear-salad",
+      "categoryId": "cat-starters",
+      "name": "Aged Vinegar Wood-Ear & Yuzu Blossom",
+      "chineseName": "陈醋云耳拌柚香",
+      "description": "Crisp mountain wood-ear mushrooms tumbled with julienned winter pear, aged Shanxi vinegar, and pressed yuzu zest.",
+      "story": "A cool, crisp opening note meant to clear the palate before warm dim sum and wok courses.",
+      "price": 16,
+      "accentHue": "#495A52",
+      "ingredients": [
+        "Mountain Wood-Ear",
+        "Asian Pear",
+        "Shanxi Mature Vinegar",
+        "Yuzu Peel",
+        "Sesame Oil"
+      ],
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 8,
+      "servingNote": "Chilled starter plate",
+      "customizations": [],
+      "salesCount": 108,
+      "costPrice": 5.44
+    },
+    {
+      "id": "dish-drunken-pigeon",
+      "categoryId": "cat-starters",
+      "name": "Ten-Year Shaoxing Marinated Scallops",
+      "chineseName": "十年花雕醉带子",
+      "description": "Hokkaido scallops gently poached and rested overnight in aged Huadiao rice wine, osmanthus honey, and green Sichuan oil.",
+      "story": "Inspired by classical Suzhou “drunken” summer starters, softened with floral wine sweetness.",
+      "price": 29,
+      "accentHue": "#8E6D55",
+      "ingredients": [
+        "Hokkaido Scallop",
+        "10-Year Shaoxing Wine",
+        "Osmanthus Honey",
+        "Green Peppercorn",
+        "Chive"
+      ],
+      "dietaryTags": [
+        "Shellfish",
+        "Signature",
+        "Chef Special"
+      ],
+      "spiceLevel": 1,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 10,
+      "servingNote": "4 chilled scallops per plate",
+      "customizations": [],
+      "salesCount": 94,
+      "costPrice": 9.86
+    },
+    {
+      "id": "dish-morel-soup",
+      "categoryId": "cat-soups",
+      "name": "Yunnan Morel & Bamboo Pith Broth",
+      "chineseName": "羊肚菌竹荪清汤",
+      "description": "Foraged mountain morels stuffed with delicate tofu custard suspended inside a golden vegetarian mushroom broth.",
+      "story": "Zero animal stock—depth comes exclusively from sun-dried porcini, roasted cabbage hearts, and kombu.",
+      "price": 24,
+      "accentHue": "#5D5642",
+      "ingredients": [
+        "Yunnan Morel",
+        "Bamboo Pith",
+        "Silken Tofu",
+        "Dried Porcini",
+        "Chive Blossom"
+      ],
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Seasonal"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 16,
+      "servingNote": "Double-boiled porcelain pot",
+      "customizations": [],
+      "salesCount": 82,
+      "costPrice": 8.16
+    },
+    {
+      "id": "dish-truffle-dumplings",
+      "categoryId": "cat-dumplings",
+      "name": "Jade Chive & Wild Mushroom Crystal Dumplings",
+      "chineseName": "翡翠松露野菌饺",
+      "description": "Spinach-tinted translucent dumplings pleated around black trumpet mushrooms, water chestnut, and winter truffle oil.",
+      "story": "Steamed until luminous and crisp at the bite with sweet bamboo shoot crunch.",
+      "price": 21,
+      "accentHue": "#3E6E56",
+      "ingredients": [
+        "Black Trumpet Mushroom",
+        "Water Chestnut",
+        "Bamboo Shoot",
+        "Spinach Juice",
+        "Black Truffle"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 12,
+      "servingNote": "5 pieces in woven cedar steamer",
+      "customizations": [],
+      "salesCount": 147,
+      "costPrice": 7.14
+    },
+    {
+      "id": "dish-shengjian",
+      "categoryId": "cat-dumplings",
+      "name": "Pan-Seared Wagyu Shengjianbao",
+      "chineseName": "生煎和牛包",
+      "description": "Feather-light leavened buns blistered in cast iron for a crackling golden base, brimming with roasted bone marrow broth and black sesame.",
+      "story": "A refined tribute to dawn alley stalls in old Shanghai.",
+      "price": 26,
+      "accentHue": "#8D5836",
+      "ingredients": [
+        "Snake River Wagyu",
+        "Leavened Dough",
+        "Black Sesame",
+        "Scallion",
+        "Roasted Marrow Broth"
+      ],
+      "dietaryTags": [
+        "Popular",
+        "Signature"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 16,
+      "servingNote": "4 crisp-bottomed buns · Served piping hot",
+      "customizations": [],
+      "salesCount": 163,
+      "costPrice": 8.84
+    },
+    {
+      "id": "dish-scallion-noodles",
+      "categoryId": "cat-noodles",
+      "name": "Slow-Charred Scallion Oil Noodles",
+      "chineseName": "古法葱油拌面",
+      "description": "Silky alkaline noodles dressed in oil infused for four hours with sweet baby scallions, tamari, and cracked white pepper.",
+      "story": "Simplicity elevated to ceremony—our kitchen’s quietest comfort dish.",
+      "price": 19,
+      "accentHue": "#6B6E47",
+      "ingredients": [
+        "Alkaline Noodles",
+        "Baby Scallions",
+        "Aged Tamari",
+        "Cold-Pressed Peanut Oil",
+        "Rock Sugar"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 10,
+      "servingNote": "Option to add sweet cured pork floss",
+      "customizations": [],
+      "salesCount": 118,
+      "costPrice": 6.46
+    },
+    {
+      "id": "dish-crab-rice",
+      "categoryId": "cat-rice",
+      "name": "Wok-Heirloom Crab & Egg White Fried Rice",
+      "chineseName": "蟹肉蛋白炒饭",
+      "description": "Day-old Wuchang jasmine rice tossed over roaring flame with whipped egg white pearls, sweet lump crab, and fragrant shallot greens.",
+      "story": "Every grain dances individually in the bowl—light, snowy, and delicately perfumed.",
+      "price": 34,
+      "accentHue": "#9A8564",
+      "ingredients": [
+        "Wuchang Jasmine Rice",
+        "Dungeness Crab Meat",
+        "Organic Egg White",
+        "Chive",
+        "Yellow Wine"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Shellfish",
+        "Signature"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 14,
+      "servingNote": "Serves two generously",
+      "customizations": [],
+      "salesCount": 152,
+      "costPrice": 11.56
+    },
+    {
+      "id": "dish-olive-rice",
+      "categoryId": "cat-rice",
+      "name": "Preserved Olive Leaf & Pine Nut Rice",
+      "chineseName": "橄榄菜松子炒饭",
+      "description": "Teochew olive-leaf paste folded through crisp-edged jasmine rice with toasted Manchurian pine nuts and emerald gai lan stems.",
+      "story": "Deeply savory and floral, finished with a whisper of aged ginger oil.",
+      "price": 23,
+      "accentHue": "#536146",
+      "ingredients": [
+        "Wuchang Rice",
+        "Preserved Olive Leaf",
+        "Toasted Pine Nuts",
+        "Gai Lan",
+        "Ginger"
+      ],
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 12,
+      "servingNote": "Pairs naturally with braised dishes",
+      "customizations": [],
+      "salesCount": 91,
+      "costPrice": 7.82
+    },
+    {
+      "id": "dish-beggar-chicken",
+      "categoryId": "cat-chicken",
+      "name": "Lotus-Wrapped Clay-Pot Heritage Chicken",
+      "chineseName": "荷香叫化童子鸡",
+      "description": "Free-range cornish hen stuffed with wild shiitake and dried lily buds, wrapped in fragrant lotus leaf and slow-baked inside sea-salt clay.",
+      "story": "Cracked open warm at the table, releasing steam perfumed with summer pond leaves.",
+      "price": 48,
+      "accentHue": "#87573D",
+      "ingredients": [
+        "Heritage Chicken",
+        "Fresh Lotus Leaf",
+        "Dried Shiitake",
+        "Lily Buds",
+        "Shaoxing Rice Wine"
+      ],
+      "dietaryTags": [
+        "Signature",
+        "Chef Special",
+        "Gluten-Free"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 35,
+      "servingNote": "Serves 2–3 guests",
+      "customizations": [],
+      "salesCount": 112,
+      "costPrice": 16.32
+    },
+    {
+      "id": "dish-chili-chicken",
+      "categoryId": "cat-chicken",
+      "name": "Velvet Chongqing Lantern Chicken",
+      "chineseName": "宫廷脆皮辣子鸡",
+      "description": "Crispy rice-flour morsels wok-tossed with sun-dried Erjingtiao chilies, aromatic numbing peppercorns, and candied orange peel.",
+      "story": "Fiery yet restrained—floral citrus notes soften the lingering tingle.",
+      "price": 29,
+      "accentHue": "#9B4028",
+      "ingredients": [
+        "Free-Range Chicken Thigh",
+        "Erjingtiao Chili",
+        "Sichuan Peppercorn",
+        "Orange Peel",
+        "Sesame"
+      ],
+      "dietaryTags": [
+        "Popular",
+        "Gluten-Free"
+      ],
+      "spiceLevel": 3,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 18,
+      "servingNote": "Aromatic & bold heat",
+      "customizations": [
+        {
+          "name": "Heat Calibration",
+          "required": true,
+          "options": [
+            {
+              "label": "Warm",
+              "priceDelta": 0
+            },
+            {
+              "label": "Traditional Fiery",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ],
+      "salesCount": 141,
+      "costPrice": 9.86
+    },
+    {
+      "id": "dish-wagyu-pepper",
+      "categoryId": "cat-beef",
+      "name": "Black Pepper & Aged Vinegar A5 Ribeye",
+      "chineseName": "黑椒陈醋和牛粒",
+      "description": "Char-seared cubes of marbled wagyu glazed with cracked Kampot black pepper, garlic chips, and sweet aged black vinegar.",
+      "story": "High-heat sear preserves melting tenderness beneath a glossy caramelized coat.",
+      "price": 68,
+      "accentHue": "#4B322C",
+      "ingredients": [
+        "Miyazaki A5 Ribeye",
+        "Kampot Black Pepper",
+        "Crispy Garlic",
+        "Aged Black Vinegar",
+        "Shishito"
+      ],
+      "dietaryTags": [
+        "Chef Special",
+        "Signature"
+      ],
+      "spiceLevel": 2,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 18,
+      "servingNote": "Medium rare standard",
+      "customizations": [
+        {
+          "name": "Temperature",
+          "required": true,
+          "options": [
+            {
+              "label": "Medium Rare",
+              "priceDelta": 0
+            },
+            {
+              "label": "Medium",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ],
+      "salesCount": 97,
+      "costPrice": 23.12
+    },
+    {
+      "id": "dish-braised-shortrib",
+      "categoryId": "cat-beef",
+      "name": "Dongpo-Style 36-Hour Beef Short Rib",
+      "chineseName": "东坡慢炖牛小排",
+      "description": "Bone-in short rib braised slowly in aged Shaoxing wine, cinnamon bark, and rock sugar until effortless beneath chopsticks.",
+      "story": "Translating Hangzhou’s iconic pork glaze onto deeply marbled California beef.",
+      "price": 58,
+      "accentHue": "#5C382E",
+      "ingredients": [
+        "Prime Beef Short Rib",
+        "Shaoxing Wine",
+        "Rock Sugar",
+        "Cassia Bark",
+        "Baby Bok Choy"
+      ],
+      "dietaryTags": [
+        "Signature",
+        "Popular"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 22,
+      "servingNote": "Accompanied by steamed lotus leaf buns",
+      "customizations": [],
+      "salesCount": 135,
+      "costPrice": 19.72
+    },
+    {
+      "id": "dish-steamed-bass",
+      "categoryId": "cat-seafood",
+      "name": "Steamed Line-Caught Branzino with Fermented Ginger",
+      "chineseName": "清蒸野鲈鱼",
+      "description": "Whole filleted sea bass steamed gently over green scallion mats and anointed with master-stock soy and sizzling peanut oil.",
+      "story": "Timed to the exact minute so flesh lifts cleanly in glistening pearls.",
+      "price": 49,
+      "accentHue": "#4A6E74",
+      "ingredients": [
+        "Line-Caught Sea Bass",
+        "Young Ginger",
+        "Fermented Soy",
+        "Scallion",
+        "Cilantro Stem"
+      ],
+      "dietaryTags": [
+        "Gluten-Free",
+        "Chef Special"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 20,
+      "servingNote": "Tableside oil infusion",
+      "customizations": [],
+      "salesCount": 88,
+      "costPrice": 16.66
+    },
+    {
+      "id": "dish-black-cod",
+      "categoryId": "cat-seafood",
+      "name": "Osmanthus Honey & Miso Black Cod",
+      "chineseName": "桂花蜜烤银鳕鱼",
+      "description": "Line-caught sablefish lacquered in sweet white miso and golden osmanthus blossoms, served over charred cabbage heart.",
+      "story": "Silky caramelization layered with late-autumn floral fragrance.",
+      "price": 52,
+      "accentHue": "#8A6F3E",
+      "ingredients": [
+        "Pacific Black Cod",
+        "Osmanthus Honey",
+        "White Miso",
+        "Charred Cabbage",
+        "Yuzu"
+      ],
+      "dietaryTags": [
+        "Popular",
+        "Signature"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 22,
+      "servingNote": "Flaky glazed fillet",
+      "customizations": [],
+      "salesCount": 121,
+      "costPrice": 17.68
+    },
+    {
+      "id": "dish-mapo-tofu",
+      "categoryId": "cat-vegetarian",
+      "name": "Aged Pixian Mapo Silken Tofu",
+      "chineseName": "陈酿豆瓣麻婆豆腐",
+      "description": "House-pressed mountain spring tofu simmered with three-year fermented broad bean paste, wild maitake mince, and green garlic shoots.",
+      "story": "Plant-forward depth matching classic Sichuan richness without compromise.",
+      "price": 23,
+      "accentHue": "#A14628",
+      "ingredients": [
+        "Artisan Silken Tofu",
+        "3-Year Pixian Doubanjiang",
+        "Maitake Mushroom",
+        "Green Garlic",
+        "Sichuan Pepper"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free",
+        "Popular"
+      ],
+      "spiceLevel": 3,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 14,
+      "servingNote": "Served bubbling in black stoneware",
+      "customizations": [
+        {
+          "name": "Spice Level",
+          "required": true,
+          "options": [
+            {
+              "label": "Gentle",
+              "priceDelta": 0
+            },
+            {
+              "label": "Classic Numbing",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ],
+      "salesCount": 158,
+      "costPrice": 7.82
+    },
+    {
+      "id": "dish-braised-cabbage",
+      "categoryId": "cat-vegetarian",
+      "name": "Charred Napa Heart & Chestnut Cream",
+      "chineseName": "栗蓉烧娃娃菜",
+      "description": "Sweet baby Napa hearts kissed over binchotan charcoal and rested inside velvety roasted chestnut reduction.",
+      "story": "Warm, grounding winter dish celebrating quiet monastic hospitality.",
+      "price": 21,
+      "accentHue": "#6F744A",
+      "ingredients": [
+        "Baby Napa Cabbage",
+        "Roasted Chestnut",
+        "Kombu Dashi",
+        "Ginkgo Nut",
+        "Chive Oil"
+      ],
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Seasonal"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 15,
+      "servingNote": "Served warm",
+      "customizations": [],
+      "salesCount": 74,
+      "costPrice": 7.14
+    },
+    {
+      "id": "dish-osmanthus-jelly",
+      "categoryId": "cat-desserts",
+      "name": "Chilled Osmanthus & White Peach Terrine",
+      "chineseName": "桂花白桃冰晶糕",
+      "description": "Translucent floral jelly suspended with late-harvest white peach slivers and served beside smoked almond milk.",
+      "story": "A cool, weightless finale shaped like afternoon sunlight over West Lake.",
+      "price": 15,
+      "accentHue": "#C48A5A",
+      "ingredients": [
+        "Osmanthus Flowers",
+        "White Peach",
+        "Rock Sugar",
+        "Bitter Almond Milk",
+        "Mint"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 6,
+      "servingNote": "Chilled glass vessel",
+      "customizations": [],
+      "salesCount": 109,
+      "costPrice": 5.1
+    },
+    {
+      "id": "dish-sesame-tart",
+      "categoryId": "cat-desserts",
+      "name": "Roasted Black Sesame & Oolong Mille-Crêpe",
+      "chineseName": "黑芝麻乌龙千层",
+      "description": "Twenty gossamer crêpes layered with stone-ground black sesame diplomat cream and roasted Tieguanyin caramel.",
+      "story": "Nutty, bittersweet, and remarkably feather-light.",
+      "price": 16,
+      "accentHue": "#383B3A",
+      "ingredients": [
+        "Black Sesame Paste",
+        "Tieguanyin Oolong",
+        "Cultured Cream",
+        "Organic Flour",
+        "Sea Salt"
+      ],
+      "dietaryTags": [
+        "Vegetarian",
+        "Popular"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 5,
+      "servingNote": "Pairs with cold-brewed Dragon Well",
+      "customizations": [],
+      "salesCount": 142,
+      "costPrice": 5.44
+    },
+    {
+      "id": "dish-longjing-tea",
+      "categoryId": "cat-beverages",
+      "name": "Pre-Qingming West Lake Dragon Well",
+      "chineseName": "明前西湖龙井",
+      "description": "First-flush spring green tea picked before April rains—chestnut aroma, emerald liquor, and velvety sweet finish.",
+      "story": "Brewed table-side at 78°C using three sequential pours.",
+      "price": 18,
+      "accentHue": "#56785D",
+      "ingredients": [
+        "Spring Longjing Green Tea Leaves",
+        "Filtered Mineral Water"
+      ],
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Seasonal"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 5,
+      "servingNote": "Serves 1–2 · Three infusions included",
+      "customizations": [
+        {
+          "name": "Service",
+          "required": true,
+          "options": [
+            {
+              "label": "Warm Clay Teapot",
+              "priceDelta": 0
+            },
+            {
+              "label": "Chilled Glass Steep",
+              "priceDelta": 2
+            }
+          ]
+        }
+      ],
+      "salesCount": 168,
+      "costPrice": 6.12
+    },
+    {
+      "id": "dish-plum-tonic",
+      "categoryId": "cat-beverages",
+      "name": "Smoked Sour Plum & Shiso Highball",
+      "chineseName": "烟熏酸梅紫苏饮",
+      "description": "House-simmered dark plum elixir brightened with wild hawthorn, red shiso infusion, and sparkling mountain water.",
+      "story": "Our zero-proof house signature crafted to cut gracefully through rich lacquered dishes.",
+      "price": 14,
+      "accentHue": "#6E3A4B",
+      "ingredients": [
+        "Smoked Black Plum",
+        "Dried Hawthorn",
+        "Red Shiso",
+        "Licorice Root",
+        "Sparkling Water"
+      ],
+      "dietaryTags": [
+        "Vegan",
+        "Vegetarian",
+        "Gluten-Free",
+        "Popular"
+      ],
+      "spiceLevel": 0,
+      "available": true,
+      "featured": false,
+      "prepMinutes": 4,
+      "servingNote": "Zero-proof botanical tonic",
+      "customizations": [],
+      "salesCount": 131,
+      "costPrice": 4.76
+    }
+  ],
+  "tables": [
+    {
+      "id": "tbl-1",
+      "number": "M1",
+      "zone": "Main Room",
+      "capacity": 2,
+      "status": "available"
+    },
+    {
+      "id": "tbl-2",
+      "number": "M2",
+      "zone": "Main Room",
+      "capacity": 2,
+      "status": "reserved"
+    },
+    {
+      "id": "tbl-3",
+      "number": "M3",
+      "zone": "Main Room",
+      "capacity": 4,
+      "status": "available"
+    },
+    {
+      "id": "tbl-4",
+      "number": "M4",
+      "zone": "Main Room",
+      "capacity": 4,
+      "status": "occupied"
+    },
+    {
+      "id": "tbl-5",
+      "number": "B1",
+      "zone": "Bamboo Courtyard",
+      "capacity": 4,
+      "status": "reserved"
+    },
+    {
+      "id": "tbl-6",
+      "number": "B2",
+      "zone": "Bamboo Courtyard",
+      "capacity": 6,
+      "status": "available"
+    },
+    {
+      "id": "tbl-7",
+      "number": "T1",
+      "zone": "Tea Counter",
+      "capacity": 2,
+      "status": "available"
+    },
+    {
+      "id": "tbl-8",
+      "number": "T2",
+      "zone": "Tea Counter",
+      "capacity": 2,
+      "status": "available"
+    },
+    {
+      "id": "tbl-9",
+      "number": "P1",
+      "zone": "Private Salon",
+      "capacity": 8,
+      "status": "reserved"
+    },
+    {
+      "id": "tbl-10",
+      "number": "P2",
+      "zone": "Private Salon",
+      "capacity": 12,
+      "status": "available"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-lin",
+      "name": "Mei-Ling Zhou",
+      "email": "meiling.zhou@example.com",
+      "phone": "+1 (415) 555-0118",
+      "role": "customer",
+      "addresses": [
+        {
+          "id": "addr-1",
+          "label": "Residence",
+          "street": "1120 Green Street",
+          "apartment": "Apt 4B",
+          "city": "San Francisco",
+          "postalCode": "94109"
+        }
+      ],
+      "favoriteIds": [
+        "dish-tea-duck",
+        "dish-crab-xlb",
+        "dish-longjing-tea"
+      ],
+      "passwordHash": "",
+      "createdAt": "2026-11-06T12:15:00.000Z"
+    },
+    {
+      "id": "usr-chen",
+      "name": "Julian Chen",
+      "email": "julian.chen@example.com",
+      "phone": "+1 (415) 555-0142",
+      "role": "customer",
+      "addresses": [
+        {
+          "id": "addr-2",
+          "label": "Studio",
+          "street": "855 Sansome Street",
+          "city": "San Francisco",
+          "postalCode": "94111"
+        }
+      ],
+      "favoriteIds": [
+        "dish-wagyu-pepper",
+        "dish-crab-rice"
+      ],
+      "passwordHash": "",
+      "createdAt": "2026-11-19T12:15:00.000Z"
+    },
+    {
+      "id": "usr-claire",
+      "name": "Claire Bennett",
+      "email": "claire.bennett@example.com",
+      "phone": "+1 (415) 555-0177",
+      "role": "customer",
+      "addresses": [],
+      "favoriteIds": [
+        "dish-silk-noodles",
+        "dish-mapo-tofu",
+        "dish-plum-tonic"
+      ],
+      "passwordHash": "",
+      "createdAt": "2026-11-30T12:15:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1001",
+      "orderNumber": "SY-1041",
+      "userId": "usr-lin",
+      "customerName": "Mei-Ling Zhou",
+      "customerEmail": "meiling.zhou@example.com",
+      "customerPhone": "+1 (415) 555-0118",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "1120 Green Street, Apt 4B, San Francisco, 94109",
+      "items": [
+        {
+          "productId": "dish-tea-duck",
+          "name": "Jasmine Tea-Smoked Duck",
+          "price": 54,
+          "quantity": 1,
+          "selectedOptions": [
+            {
+              "group": "Portion",
+              "label": "Half Duck Breast",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "productId": "dish-crab-xlb",
+          "name": "Golden Crab Roe Xiaolongbao",
+          "price": 24,
+          "quantity": 2,
+          "selectedOptions": [
+            {
+              "group": "Basket Size",
+              "label": "Standard (6 pcs)",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "productId": "dish-longjing-tea",
+          "name": "Pre-Qingming West Lake Dragon Well",
+          "price": 18,
+          "quantity": 1,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 120,
+      "discount": 12,
+      "couponCode": "TEAHOUSE12",
+      "deliveryFee": 0,
+      "tax": 9.32,
+      "total": 117.32,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "status": "completed",
+      "createdAt": "2026-12-12T17:15:00.000Z",
+      "updatedAt": "2026-12-12T18:15:00.000Z"
+    },
+    {
+      "id": "ord-1002",
+      "orderNumber": "SY-1042",
+      "userId": "usr-chen",
+      "customerName": "Julian Chen",
+      "customerEmail": "julian.chen@example.com",
+      "customerPhone": "+1 (415) 555-0142",
+      "fulfillmentType": "pickup",
+      "items": [
+        {
+          "productId": "dish-wagyu-pepper",
+          "name": "Black Pepper & Aged Vinegar A5 Ribeye",
+          "price": 68,
+          "quantity": 1,
+          "selectedOptions": [
+            {
+              "group": "Temperature",
+              "label": "Medium Rare",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "productId": "dish-crab-rice",
+          "name": "Wok-Heirloom Crab & Egg White Fried Rice",
+          "price": 34,
+          "quantity": 1,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 102,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tax": 8.8,
+      "total": 110.8,
+      "paymentMethod": "apple_pay",
+      "paymentStatus": "paid",
+      "status": "completed",
+      "createdAt": "2026-12-13T19:15:00.000Z",
+      "updatedAt": "2026-12-13T20:15:00.000Z"
+    },
+    {
+      "id": "ord-1003",
+      "orderNumber": "SY-1043",
+      "userId": "usr-claire",
+      "customerName": "Claire Bennett",
+      "customerEmail": "claire.bennett@example.com",
+      "customerPhone": "+1 (415) 555-0177",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "2400 Filbert Street, San Francisco, 94123",
+      "items": [
+        {
+          "productId": "dish-silk-noodles",
+          "name": "Sesame & Black Vinegar Silk Noodles",
+          "price": 22,
+          "quantity": 2,
+          "selectedOptions": [
+            {
+              "group": "Spice Level",
+              "label": "Mild Warmth",
+              "priceDelta": 0
+            }
+          ]
+        },
+        {
+          "productId": "dish-mapo-tofu",
+          "name": "Aged Pixian Mapo Silken Tofu",
+          "price": 23,
+          "quantity": 1,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-plum-tonic",
+          "name": "Smoked Sour Plum & Shiso Highball",
+          "price": 14,
+          "quantity": 2,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 95,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tax": 8.19,
+      "total": 103.19,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "status": "completed",
+      "createdAt": "2026-12-14T13:15:00.000Z",
+      "updatedAt": "2026-12-14T14:15:00.000Z"
+    },
+    {
+      "id": "ord-1004",
+      "orderNumber": "SY-1044",
+      "customerName": "David Park",
+      "customerEmail": "david.park@example.com",
+      "customerPhone": "+1 (415) 555-0133",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "510 Pacific Ave, San Francisco, 94133",
+      "items": [
+        {
+          "productId": "dish-beggar-chicken",
+          "name": "Lotus-Wrapped Clay-Pot Heritage Chicken",
+          "price": 48,
+          "quantity": 1,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-braised-shortrib",
+          "name": "Dongpo-Style 36-Hour Beef Short Rib",
+          "price": 58,
+          "quantity": 1,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-osmanthus-jelly",
+          "name": "Chilled Osmanthus & White Peach Terrine",
+          "price": 15,
+          "quantity": 2,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 136,
+      "discount": 20.4,
+      "couponCode": "SUYAN15",
+      "deliveryFee": 0,
+      "tax": 9.97,
+      "total": 125.57,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "status": "completed",
+      "createdAt": "2026-12-15T18:15:00.000Z",
+      "updatedAt": "2026-12-15T19:15:00.000Z"
+    },
+    {
+      "id": "ord-1005",
+      "orderNumber": "SY-1045",
+      "customerName": "Elena Alvarez",
+      "customerEmail": "elena.a@example.com",
+      "customerPhone": "+1 (415) 555-0166",
+      "fulfillmentType": "pickup",
+      "items": [
+        {
+          "productId": "dish-black-cod",
+          "name": "Osmanthus Honey & Miso Black Cod",
+          "price": 52,
+          "quantity": 1,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-truffle-dumplings",
+          "name": "Jade Chive & Wild Mushroom Crystal Dumplings",
+          "price": 21,
+          "quantity": 2,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 94,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tax": 8.11,
+      "total": 102.11,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "status": "completed",
+      "createdAt": "2026-12-16T16:15:00.000Z",
+      "updatedAt": "2026-12-16T17:15:00.000Z"
+    },
+    {
+      "id": "ord-1006",
+      "orderNumber": "SY-1046",
+      "userId": "usr-lin",
+      "customerName": "Mei-Ling Zhou",
+      "customerEmail": "meiling.zhou@example.com",
+      "customerPhone": "+1 (415) 555-0118",
+      "fulfillmentType": "delivery",
+      "deliveryAddress": "1120 Green Street, Apt 4B, San Francisco, 94109",
+      "items": [
+        {
+          "productId": "dish-tea-duck",
+          "name": "Jasmine Tea-Smoked Duck",
+          "price": 54,
+          "quantity": 1,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-lotus-broth",
+          "name": "Clear Lotus & Wild Shrimp Consommé",
+          "price": 26,
+          "quantity": 2,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-sesame-tart",
+          "name": "Roasted Black Sesame & Oolong Mille-Crêpe",
+          "price": 16,
+          "quantity": 2,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 138,
+      "discount": 0,
+      "deliveryFee": 0,
+      "tax": 11.9,
+      "total": 149.9,
+      "paymentMethod": "apple_pay",
+      "paymentStatus": "paid",
+      "status": "preparing",
+      "createdAt": "2026-12-17T18:15:00.000Z",
+      "updatedAt": "2026-12-18T11:15:00.000Z"
+    },
+    {
+      "id": "ord-1007",
+      "orderNumber": "SY-1047",
+      "userId": "usr-chen",
+      "customerName": "Julian Chen",
+      "customerEmail": "julian.chen@example.com",
+      "customerPhone": "+1 (415) 555-0142",
+      "fulfillmentType": "pickup",
+      "items": [
+        {
+          "productId": "dish-crab-xlb",
+          "name": "Golden Crab Roe Xiaolongbao",
+          "price": 24,
+          "quantity": 2,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-shengjian",
+          "name": "Pan-Seared Wagyu Shengjianbao",
+          "price": 26,
+          "quantity": 1,
+          "selectedOptions": []
+        },
+        {
+          "productId": "dish-silk-noodles",
+          "name": "Sesame & Black Vinegar Silk Noodles",
+          "price": 22,
+          "quantity": 1,
+          "selectedOptions": []
+        }
+      ],
+      "subtotal": 96,
+      "discount": 12,
+      "couponCode": "TEAHOUSE12",
+      "deliveryFee": 0,
+      "tax": 7.25,
+      "total": 91.25,
+      "paymentMethod": "card",
+      "paymentStatus": "paid",
+      "status": "pending",
+      "createdAt": "2026-12-18T11:15:00.000Z",
+      "updatedAt": "2026-12-18T11:15:00.000Z"
+    }
+  ],
+  "reservations": [
+    {
+      "id": "res-2001",
+      "confirmationCode": "SYR-8041",
+      "userId": "usr-lin",
+      "guestName": "Mei-Ling Zhou",
+      "guestEmail": "meiling.zhou@example.com",
+      "guestPhone": "+1 (415) 555-0118",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "guests": 4,
+      "zonePreference": "Bamboo Courtyard",
+      "tableId": "tbl-5",
+      "occasion": "Anniversary",
+      "specialRequests": "Quiet corner overlooking the water courtyard, oolong tea pairing.",
+      "status": "confirmed",
+      "createdAt": "2026-12-14T12:15:00.000Z"
+    },
+    {
+      "id": "res-2002",
+      "confirmationCode": "SYR-8042",
+      "userId": "usr-chen",
+      "guestName": "Julian Chen",
+      "guestEmail": "julian.chen@example.com",
+      "guestPhone": "+1 (415) 555-0142",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "guests": 2,
+      "zonePreference": "Main Room",
+      "tableId": "tbl-2",
+      "occasion": "Evening Tasting",
+      "status": "confirmed",
+      "createdAt": "2026-12-15T12:15:00.000Z"
+    },
+    {
+      "id": "res-2003",
+      "confirmationCode": "SYR-8043",
+      "guestName": "Hannah Sato",
+      "guestEmail": "hannah.sato@example.com",
+      "guestPhone": "+1 (415) 555-0155",
+      "date": "2026-12-19",
+      "time": "18:30",
+      "guests": 6,
+      "zonePreference": "Private Salon",
+      "tableId": "tbl-9",
+      "occasion": "Family Dinner",
+      "specialRequests": "One guest is strictly gluten-free.",
+      "status": "confirmed",
+      "createdAt": "2026-12-16T12:15:00.000Z"
+    },
+    {
+      "id": "res-2004",
+      "confirmationCode": "SYR-8044",
+      "userId": "usr-claire",
+      "guestName": "Claire Bennett",
+      "guestEmail": "claire.bennett@example.com",
+      "guestPhone": "+1 (415) 555-0177",
+      "date": "2026-12-20",
+      "time": "12:30",
+      "guests": 2,
+      "zonePreference": "Tea Counter",
+      "tableId": "tbl-7",
+      "occasion": "Afternoon Tea",
+      "status": "confirmed",
+      "createdAt": "2026-12-17T12:15:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "id": "cpn-first",
+      "code": "SUYAN15",
+      "description": "15% courtesy on your first online table order",
+      "discountType": "percent",
+      "value": 15,
+      "minOrder": 40,
+      "active": true,
+      "usageCount": 38,
+      "expiresAt": "2027-03-18"
+    },
+    {
+      "id": "cpn-tea",
+      "code": "TEAHOUSE12",
+      "description": "$12 off dinner orders over $85",
+      "discountType": "fixed",
+      "value": 12,
+      "minOrder": 85,
+      "active": true,
+      "usageCount": 21,
+      "expiresAt": "2027-02-16"
+    },
+    {
+      "id": "cpn-autumn",
+      "code": "HARVEST20",
+      "description": "20% seasonal tasting offer on orders above $120",
+      "discountType": "percent",
+      "value": 20,
+      "minOrder": 120,
+      "active": true,
+      "usageCount": 14,
+      "expiresAt": "2027-01-17"
+    }
+  ],
+  "banners": [
+    {
+      "id": "bnr-1",
+      "title": "Evening Tea-Smoked Duck Course — Complimentary First Steep",
+      "subtitle": "Use code SUYAN15 for 15% off your first online pickup or delivery order over $40.",
+      "code": "SUYAN15",
+      "active": true
+    }
+  ],
+  "adminCredentialHash": null,
+  "orderCounter": 1048,
+  "reservationCounter": 8045,
+  "adminStaff": [],
+  "rolePermissions": {
+    "super_admin": [
+      "overview.view",
+      "analytics.view",
+      "orders.view",
+      "orders.manage",
+      "kitchen.manage",
+      "tables.manage",
+      "reservations.manage",
+      "menu.manage",
+      "inventory.manage",
+      "customers.view",
+      "marketing.manage",
+      "cms.manage",
+      "design.manage",
+      "finance.manage",
+      "settings.manage",
+      "users.manage",
+      "logs.view",
+      "backup.manage"
+    ],
+    "restaurant_manager": [
+      "overview.view",
+      "analytics.view",
+      "orders.view",
+      "orders.manage",
+      "kitchen.manage",
+      "tables.manage",
+      "reservations.manage",
+      "menu.manage",
+      "inventory.manage",
+      "customers.view",
+      "marketing.manage",
+      "cms.manage",
+      "logs.view"
+    ],
+    "order_manager": [
+      "overview.view",
+      "orders.view",
+      "orders.manage",
+      "tables.manage",
+      "reservations.manage",
+      "customers.view"
+    ],
+    "kitchen_staff": [
+      "overview.view",
+      "orders.view",
+      "kitchen.manage",
+      "inventory.manage"
+    ],
+    "marketing_manager": [
+      "overview.view",
+      "analytics.view",
+      "customers.view",
+      "marketing.manage",
+      "cms.manage"
+    ],
+    "content_editor": [
+      "overview.view",
+      "cms.manage",
+      "design.manage",
+      "menu.manage"
+    ],
+    "financial_manager": [
+      "overview.view",
+      "analytics.view",
+      "orders.view",
+      "finance.manage",
+      "logs.view"
+    ]
+  },
+  "ingredients": [
+    {
+      "id": "ing-duck",
+      "name": "Pasture-Raised Sonoma Duck",
+      "category": "Poultry",
+      "unit": "kg",
+      "stockQty": 26,
+      "minStock": 8,
+      "costPerUnit": 24,
+      "supplier": "Liberty Farms",
+      "linkedProductIds": [
+        "dish-tea-duck"
+      ],
+      "lastRestockedAt": "2026-12-16T17:10:51.249Z"
+    },
+    {
+      "id": "ing-crab-roe",
+      "name": "Dungeness Crab Roe",
+      "category": "Seafood",
+      "unit": "kg",
+      "stockQty": 4.5,
+      "minStock": 5,
+      "costPerUnit": 68,
+      "supplier": "Half Moon Bay Catch",
+      "linkedProductIds": [
+        "dish-crab-xlb"
+      ],
+      "lastRestockedAt": "2026-12-14T17:10:51.249Z"
+    },
+    {
+      "id": "ing-jasmine-tea",
+      "name": "Fuzhou Jasmine Pearl Leaves",
+      "category": "Tea",
+      "unit": "kg",
+      "stockQty": 6.2,
+      "minStock": 2,
+      "costPerUnit": 54,
+      "supplier": "Wuyi Leaf Co.",
+      "linkedProductIds": [
+        "dish-tea-duck",
+        "dish-dragon-well"
+      ],
+      "lastRestockedAt": "2026-12-12T17:10:51.249Z"
+    },
+    {
+      "id": "ing-flour",
+      "name": "Stone-Milled Heirloom Wheat",
+      "category": "Pantry",
+      "unit": "kg",
+      "stockQty": 48,
+      "minStock": 12,
+      "costPerUnit": 4.5,
+      "supplier": "Central Milling",
+      "linkedProductIds": [
+        "dish-crab-xlb",
+        "dish-sesame-noodles"
+      ],
+      "lastRestockedAt": "2026-12-15T17:10:51.249Z"
+    },
+    {
+      "id": "ing-vinegar",
+      "name": "Aged Zhenjiang Black Vinegar",
+      "category": "Pantry",
+      "unit": "L",
+      "stockQty": 14,
+      "minStock": 4,
+      "costPerUnit": 11,
+      "supplier": "Jiangnan Cellars",
+      "linkedProductIds": [
+        "dish-sesame-noodles"
+      ],
+      "lastRestockedAt": "2026-12-13T17:10:51.249Z"
+    },
+    {
+      "id": "ing-wagyu",
+      "name": "Miyazaki A5 Strip Loin",
+      "category": "Beef",
+      "unit": "kg",
+      "stockQty": 3.2,
+      "minStock": 4,
+      "costPerUnit": 142,
+      "supplier": "Pacific Prime Imports",
+      "linkedProductIds": [
+        "dish-wagyu-shengjian"
+      ],
+      "lastRestockedAt": "2026-12-15T17:10:51.250Z"
+    },
+    {
+      "id": "ing-dragon-well",
+      "name": "Pre-Qingming Longjing Tea",
+      "category": "Tea",
+      "unit": "kg",
+      "stockQty": 2.8,
+      "minStock": 1.5,
+      "costPerUnit": 118,
+      "supplier": "West Lake Guild",
+      "linkedProductIds": [
+        "dish-dragon-well"
+      ],
+      "lastRestockedAt": "2026-12-11T17:10:51.250Z"
+    },
+    {
+      "id": "ing-morels",
+      "name": "Wild Yunnan Morel Mushrooms",
+      "category": "Produce",
+      "unit": "kg",
+      "stockQty": 3.6,
+      "minStock": 2,
+      "costPerUnit": 76,
+      "supplier": "Far West Fungi",
+      "linkedProductIds": [
+        "dish-morel-soup"
+      ],
+      "lastRestockedAt": "2026-12-16T17:10:51.250Z"
+    },
+    {
+      "id": "ing-lotus",
+      "name": "Winter Lotus Root",
+      "category": "Produce",
+      "unit": "kg",
+      "stockQty": 19,
+      "minStock": 6,
+      "costPerUnit": 6.5,
+      "supplier": "Delta Organics",
+      "linkedProductIds": [
+        "dish-lotus-tart"
+      ],
+      "lastRestockedAt": "2026-12-17T17:10:51.250Z"
+    },
+    {
+      "id": "ing-sesame",
+      "name": "Toasted Black Sesame Paste",
+      "category": "Pantry",
+      "unit": "kg",
+      "stockQty": 9.5,
+      "minStock": 3,
+      "costPerUnit": 16,
+      "supplier": "Golden Mill",
+      "linkedProductIds": [
+        "dish-sesame-noodles"
+      ],
+      "lastRestockedAt": "2026-12-14T17:10:51.250Z"
+    }
+  ],
+  "purchases": [
+    {
+      "id": "pur-1",
+      "ingredientId": "ing-duck",
+      "ingredientName": "Pasture-Raised Sonoma Duck",
+      "quantity": 20,
+      "totalCost": 480,
+      "supplier": "Liberty Farms",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-16T17:10:51.250Z"
+    },
+    {
+      "id": "pur-2",
+      "ingredientId": "ing-morels",
+      "ingredientName": "Wild Yunnan Morel Mushrooms",
+      "quantity": 4,
+      "totalCost": 304,
+      "supplier": "Far West Fungi",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-16T17:10:51.250Z"
+    },
+    {
+      "id": "pur-3",
+      "ingredientId": "ing-flour",
+      "ingredientName": "Stone-Milled Heirloom Wheat",
+      "quantity": 30,
+      "totalCost": 135,
+      "supplier": "Central Milling",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-15T17:10:51.250Z"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "title": "Monthly Dining Room Lease",
+      "category": "Rent & Utilities",
+      "amount": 4200,
+      "date": "2026-12-06",
+      "vendor": "Waverly Courtyard Holdings",
+      "notes": "Jackson Square ground floor",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-06T17:10:51.250Z"
+    },
+    {
+      "id": "exp-2",
+      "title": "Kitchen & Service Payroll",
+      "category": "Payroll",
+      "amount": 6850,
+      "date": "2026-12-09",
+      "vendor": "Internal Payroll",
+      "notes": "Bi-weekly front & back of house",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-09T17:10:51.250Z"
+    },
+    {
+      "id": "exp-3",
+      "title": "Liberty Farms Duck & Poultry",
+      "category": "Ingredients",
+      "amount": 740,
+      "date": "2026-12-12",
+      "vendor": "Liberty Farms",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-12T17:10:51.250Z"
+    },
+    {
+      "id": "exp-4",
+      "title": "West Lake & Wuyi Tea Allocation",
+      "category": "Tea & Wine",
+      "amount": 520,
+      "date": "2026-12-13",
+      "vendor": "Wuyi Leaf Co.",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-13T17:10:51.250Z"
+    },
+    {
+      "id": "exp-5",
+      "title": "Thermal Porcelain Takeaway Boxes",
+      "category": "Packaging",
+      "amount": 310,
+      "date": "2026-12-15",
+      "vendor": "VesselPack Studio",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-15T17:10:51.250Z"
+    },
+    {
+      "id": "exp-6",
+      "title": "Autumn Photography & Editorial Print",
+      "category": "Marketing",
+      "amount": 480,
+      "date": "2026-12-16",
+      "vendor": "Studio Nine Press",
+      "recordedBy": "Super Admin",
+      "createdAt": "2026-12-16T17:10:51.250Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "dish-tea-duck",
+      "dishName": "Jasmine Tea-Smoked Duck",
+      "customerName": "Kenji Takahashi",
+      "rating": 5,
+      "comment": "Crisp lacquer, nuanced camphor smoke, unforgettable balance.",
+      "status": "published",
+      "createdAt": "2026-12-17T17:10:51.250Z"
+    },
+    {
+      "id": "rev-2",
+      "productId": "dish-crab-xlb",
+      "dishName": "Golden Crab Roe Xiaolongbao",
+      "customerName": "Marguerite Delacroix",
+      "rating": 5,
+      "comment": "Delicate wrappers with generous golden roe broth.",
+      "status": "published",
+      "createdAt": "2026-12-16T17:10:51.250Z"
+    },
+    {
+      "id": "rev-3",
+      "productId": "dish-sesame-noodles",
+      "dishName": "Sesame & Black Vinegar Noodles",
+      "customerName": "Samuel Okafor",
+      "rating": 5,
+      "comment": "Arrived steaming and aromatic, remarkable texture.",
+      "status": "published",
+      "createdAt": "2026-12-15T17:10:51.250Z"
+    },
+    {
+      "id": "rev-4",
+      "productId": "dish-wagyu-shengjian",
+      "dishName": "Crisp Wagyu Shengjianbao",
+      "customerName": "Elena Vance",
+      "rating": 4,
+      "comment": "Rich sear and juicy center; loved the black vinegar pairing.",
+      "status": "pending",
+      "createdAt": "2026-12-18T17:10:51.250Z"
+    }
+  ],
+  "subscribers": [
+    {
+      "id": "sub-1",
+      "email": "linnea.hart@example.com",
+      "name": "Linnea Hart",
+      "segment": "VIP Guests",
+      "active": true,
+      "subscribedAt": "2026-11-30T17:10:51.250Z"
+    },
+    {
+      "id": "sub-2",
+      "email": "marcus.chen@example.com",
+      "name": "Marcus Chen",
+      "segment": "Tea Collectors",
+      "active": true,
+      "subscribedAt": "2026-12-06T17:10:51.250Z"
+    },
+    {
+      "id": "sub-3",
+      "email": "sophie.lau@example.com",
+      "name": "Sophie Lau",
+      "segment": "Courtyard Diners",
+      "active": true,
+      "subscribedAt": "2026-12-12T17:10:51.250Z"
+    }
+  ],
+  "campaigns": [
+    {
+      "id": "cmp-1",
+      "name": "Autumn Tea-Smoked Feast",
+      "channel": "Homepage",
+      "status": "active",
+      "couponCode": "SUYAN15",
+      "audience": "First-time online guests",
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-17",
+      "budget": 350,
+      "impressions": 0,
+      "clicks": 0,
+      "conversions": 0,
+      "createdAt": "2026-12-04T17:10:51.250Z"
+    },
+    {
+      "id": "cmp-2",
+      "name": "Midday Tea-House Lunch",
+      "channel": "Newsletter",
+      "status": "active",
+      "couponCode": "TEAHOUSE12",
+      "audience": "Courtyard Diners",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-08",
+      "budget": 220,
+      "impressions": 0,
+      "clicks": 0,
+      "conversions": 0,
+      "createdAt": "2026-12-11T17:10:51.250Z"
+    }
+  ],
+  "cmsPublished": {
+    "seoDefaultTitle": "Sù Yán 素言 — Contemporary Jiangnan Dining",
+    "seoDefaultDescription": "Quiet precision, botanical broths, wood-fired lacquered meats, and hand-folded silk dumplings from Suzhou & Hangzhou reimagined through contemporary Chinese architecture.",
+    "homepageSections": [
+      {
+        "id": "sec-hero",
+        "type": "hero",
+        "label": "Hero Showcase",
+        "eyebrow": "Jiangnan Gastronomy",
+        "title": "First light over warm porcelain and delicate steam.",
+        "subtitle": "Hand-folded eighteen-pleat dim sum, jasmine tea-smoked duck, and twelve-hour earthenware broths.",
+        "ctaLabel": "Reserve a Table",
+        "ctaTarget": "reserve",
+        "bgStyle": "canvas",
+        "layout": "split",
+        "imageUrl": "/src/assets/images/hero_suyan_table_1797610723717.jpg",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "sec-promo-banner",
+        "type": "promotional_banner",
+        "label": "Announcement Strip",
+        "eyebrow": "Seasonal Courtesy",
+        "title": "Autumn Tea-Smoked Feast",
+        "subtitle": "Use code SUYAN15 for 15% off your first online pickup or delivery order over $40.",
+        "ctaLabel": "Order Online",
+        "ctaTarget": "menu",
+        "bgStyle": "accent_tint",
+        "layout": "centered",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "sec-categories",
+        "type": "categories",
+        "label": "Circular Category Explorer",
+        "eyebrow": "01. Culinary Chapters",
+        "title": "Twelve rooms of Jiangnan flavor.",
+        "subtitle": "Browse seasonal chapters from delicate cold-smoked starters to single-mountain teas.",
+        "ctaLabel": "Full Menu",
+        "ctaTarget": "menu",
+        "bgStyle": "canvas",
+        "layout": "grid",
+        "visible": true,
+        "order": 3
+      },
+      {
+        "id": "sec-signatures",
+        "type": "signature_collection",
+        "label": "Signature Dishes & Flagship",
+        "eyebrow": "02. Chef’s Signatures",
+        "title": "Dishes shaped by smoke, broth, and silk pleats.",
+        "subtitle": "Hand-selected favorites ordered daily in our courtyard dining room and delivered warm.",
+        "ctaLabel": "Explore All Dishes",
+        "ctaTarget": "menu",
+        "bgStyle": "surface",
+        "layout": "grid",
+        "visible": true,
+        "order": 4
+      },
+      {
+        "id": "sec-philosophy",
+        "type": "chef_intro",
+        "label": "Radial Culinary Philosophy",
+        "eyebrow": "03. Culinary Philosophy",
+        "title": "Four disciplines orbiting one calm table.",
+        "subtitle": "Clay broth clarification, jasmine smoke curing, eighteen-pleat folding, and 78°C tea pairing.",
+        "bgStyle": "canvas",
+        "layout": "radial",
+        "imageUrl": "/src/assets/images/chef_portrait_editorial_1797610727004.jpg",
+        "visible": true,
+        "order": 5
+      },
+      {
+        "id": "sec-offers",
+        "type": "featured_dishes",
+        "label": "Seasonal Offers & Experiences",
+        "eyebrow": "04. Seasonal Privileges",
+        "title": "Curated courting offers & private rooms.",
+        "subtitle": "From online pickup privileges to acoustic walnut private dining salons.",
+        "ctaLabel": "Reserve Courtyard",
+        "ctaTarget": "reserve",
+        "bgStyle": "surface",
+        "layout": "grid",
+        "visible": true,
+        "order": 6
+      },
+      {
+        "id": "sec-testimonials",
+        "type": "testimonials",
+        "label": "Guest Voices",
+        "eyebrow": "05. Guest Voices",
+        "title": "Notes left beside empty tea cups.",
+        "subtitle": "Verified reflections from critics, designers, and returning courtyard guests.",
+        "bgStyle": "canvas",
+        "layout": "grid",
+        "visible": true,
+        "order": 7
+      },
+      {
+        "id": "sec-contact",
+        "type": "contact",
+        "label": "Visit, Hours & FAQ",
+        "eyebrow": "06. Visit & Concierge",
+        "title": "Find quiet in Jackson Square.",
+        "subtitle": "Hours, address, private salon inquiries, and frequently asked questions.",
+        "ctaLabel": "Book a Table",
+        "ctaTarget": "reserve",
+        "bgStyle": "surface",
+        "layout": "split",
+        "visible": true,
+        "order": 8
+      }
+    ],
+    "pages": [
+      {
+        "id": "pg-home",
+        "slug": "home",
+        "title": "Home",
+        "navLabel": "Home",
+        "metaTitle": "Sù Yán 素言 — Contemporary Jiangnan Dining",
+        "metaDescription": "Fine Chinese dining, dim sum, tea-smoked duck, and online ordering in Jackson Square, San Francisco.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "Sù Yán Courtyard",
+        "heroSubtitle": "Managed dynamically via the Homepage Builder.",
+        "bodyText": "Homepage sections are assembled directly in the Homepage Builder.",
+        "layout": "editorial",
+        "updatedAt": "2026-12-17T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-story",
+        "slug": "story",
+        "title": "Our Story",
+        "navLabel": "Our Story",
+        "metaTitle": "Our Story — Sù Yán",
+        "metaDescription": "Four generations of Jiangnan home cooking and tea-house hospitality in San Francisco.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "A quiet conversation between Suzhou tradition and contemporary calm.",
+        "heroSubtitle": "Founded in Jackson Square, Sù Yán translates four generations of Jiangnan home cooking and tea-house hospitality into an intimate architectural sanctuary.",
+        "heroImageUrl": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "bodyText": "We cure duck breasts for forty-eight hours, clarify clay broths overnight, and pair every table with pre-Qingming Dragon Well steeped at exact temperatures.",
+        "layout": "editorial",
+        "updatedAt": "2026-12-16T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-menu",
+        "slug": "menu",
+        "title": "Menu",
+        "navLabel": "Menu",
+        "metaTitle": "Seasonal Menu — Sù Yán",
+        "metaDescription": "Explore 24 signature Jiangnan dishes across 12 curated culinary chapters.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "Twelve chapters of Jiangnan craft.",
+        "heroSubtitle": "Filter by culinary chapter, dietary note, or spice level. Customize portions and tea pairings inline.",
+        "bodyText": "All dishes are prepared fresh daily with seasonal Pacific produce and heritage Chinese pantry ingredients.",
+        "layout": "centered",
+        "updatedAt": "2026-12-17T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-reserve",
+        "slug": "reserve",
+        "title": "Reservations",
+        "navLabel": "Reservations",
+        "metaTitle": "Reserve a Table — Sù Yán",
+        "metaDescription": "Book the Bamboo Courtyard, Main Room, Tea Counter, or Private Salon.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "Reserve your quiet hour.",
+        "heroSubtitle": "Select your preferred date, seating window, and dining room atmosphere.",
+        "heroImageUrl": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "bodyText": "For parties larger than 12 or bespoke banquet tastings, please reach our concierge desk.",
+        "layout": "split",
+        "updatedAt": "2026-12-15T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-offers",
+        "slug": "offers",
+        "title": "Special Offers",
+        "navLabel": "Offers",
+        "metaTitle": "Seasonal Offers & Dining Privileges — Sù Yán",
+        "metaDescription": "Current dining privileges, online order codes, and seasonal tasting menus.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Seasonal privileges & tasting invitations.",
+        "heroSubtitle": "Enjoy complimentary tea rituals, online pickup savings, and harvest family feasts.",
+        "heroImageUrl": "/src/assets/images/dish_tea_duck_1797610725811.jpg",
+        "bodyText": "Present code SUYAN15 for 15% off your first online order above $40, TEAHOUSE12 for $12 off lunch orders above $60, or HARVEST20 for 20% off family feasts above $140.",
+        "layout": "editorial",
+        "updatedAt": "2026-12-14T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-gallery",
+        "slug": "gallery",
+        "title": "Gallery",
+        "navLabel": "Gallery",
+        "metaTitle": "Visual Gallery — Sù Yán",
+        "metaDescription": "Photography of our dishes, plaster dining rooms, and culinary craft.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Light, steam, porcelain, and timber.",
+        "heroSubtitle": "A quiet archive of rooms, plates, and morning rituals.",
+        "heroImageUrl": "/src/assets/images/hero_suyan_table_1797610723717.jpg",
+        "bodyText": "Every image reflects seasonal daylight shifting gently through our bamboo courtyard.",
+        "layout": "centered",
+        "updatedAt": "2026-12-13T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-contact",
+        "slug": "contact",
+        "title": "Contact",
+        "navLabel": "Contact",
+        "metaTitle": "Contact & Hours — Sù Yán",
+        "metaDescription": "Visit Sù Yán in Jackson Square, San Francisco.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Concierge & Private Dining Desk.",
+        "heroSubtitle": "428 Waverly Courtyard, Jackson Square, San Francisco, CA 94111.",
+        "bodyText": "Reach our host desk daily for private salons, allergy notes, corporate gifting, and tea tastings.",
+        "layout": "split",
+        "updatedAt": "2026-12-13T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-faq",
+        "slug": "faq",
+        "title": "FAQ",
+        "navLabel": "FAQ",
+        "metaTitle": "Frequently Asked Questions — Sù Yán",
+        "metaDescription": "Dietary accommodations, parking, reservations, and delivery questions.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Guest Guide & Questions.",
+        "heroSubtitle": "Everything to know before visiting our dining room or ordering directly.",
+        "bodyText": "We welcome vegan, vegetarian, and gluten-free preferences across our menu. Thermal delivery covers a 6-mile radius with complimentary shipping over $85.",
+        "layout": "centered",
+        "updatedAt": "2026-12-12T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-food-details",
+        "slug": "food-details",
+        "title": "Food Details Template",
+        "navLabel": "Dish Details",
+        "metaTitle": "Dish Details — Sù Yán",
+        "metaDescription": "Detailed story, allergens, pairings, and customization options.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": false,
+        "heroTitle": "Dish Detail Experience",
+        "heroSubtitle": "Displays origin notes, dietary tags, spice levels, and add-ons.",
+        "bodyText": "Individual dishes render inside our circular-first culinary detail modal.",
+        "layout": "split",
+        "updatedAt": "2026-12-11T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      }
+    ],
+    "header": {
+      "logoText": "Sù Yán",
+      "chineseName": "素言",
+      "tagline": "Jiangnan Dining",
+      "ctaLabel": "Reserve",
+      "ctaTarget": "reserve",
+      "sticky": true,
+      "showSearch": true,
+      "showAtmosphereSelector": true,
+      "showAccount": true,
+      "showCart": true,
+      "showMegaMenu": true,
+      "navItems": [
+        {
+          "id": "nav-home",
+          "label": "Home",
+          "target": "home",
+          "kind": "route",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "nav-menu",
+          "label": "Menu",
+          "target": "menu",
+          "kind": "route",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "id": "nav-story",
+          "label": "Our Story",
+          "target": "story",
+          "kind": "route",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "id": "nav-reserve",
+          "label": "Reservations",
+          "target": "reserve",
+          "kind": "route",
+          "visible": true,
+          "order": 4
+        },
+        {
+          "id": "nav-offers",
+          "label": "Offers",
+          "target": "offers",
+          "kind": "page",
+          "visible": false,
+          "order": 5
+        }
+      ]
+    },
+    "footer": {
+      "description": "Contemporary Jiangnan & Tea-House Gastronomy in Jackson Square, San Francisco.",
+      "copyright": "© 2026 Sù Yán Dining Group. All rights reserved.",
+      "showNewsletter": true,
+      "showPaymentIcons": true,
+      "socialLinks": [
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com"
+        },
+        {
+          "label": "RedNote",
+          "url": "https://xiaohongshu.com"
+        },
+        {
+          "label": "Journal",
+          "url": "#story"
+        }
+      ],
+      "columns": [
+        {
+          "id": "col-explore",
+          "title": "Explore",
+          "links": [
+            {
+              "label": "Home",
+              "target": "home"
+            },
+            {
+              "label": "Seasonal Menu",
+              "target": "menu"
+            },
+            {
+              "label": "Our Story",
+              "target": "story"
+            },
+            {
+              "label": "Reservations",
+              "target": "reserve"
+            }
+          ]
+        },
+        {
+          "id": "col-guest",
+          "title": "Guest Services",
+          "links": [
+            {
+              "label": "Special Offers",
+              "target": "page:offers"
+            },
+            {
+              "label": "Gallery",
+              "target": "page:gallery"
+            },
+            {
+              "label": "Contact & Hours",
+              "target": "page:contact"
+            },
+            {
+              "label": "FAQ",
+              "target": "page:faq"
+            }
+          ]
+        }
+      ]
+    },
+    "popup": {
+      "enabled": false,
+      "title": "Autumn Tea & Dim Sum Privilege",
+      "subtitle": "Join our courtyard journal for seasonal tasting invitations and 15% off your first online order.",
+      "couponCode": "SUYAN15",
+      "ctaLabel": "Explore Seasonal Menu",
+      "ctaTarget": "menu",
+      "delaySeconds": 6,
+      "imageUrl": "/src/assets/images/dish_soup_dumplings_1797610725174.jpg"
+    },
+    "testimonials": [
+      {
+        "id": "tst-1",
+        "quote": "Rarely does a dining room understand restraint this well. The tea-smoked duck arrived beneath camphor smoke just as evening light shifted to amber across the plaster wall.",
+        "author": "Kenji Takahashi",
+        "role": "Architecture Critic, Pacific Design Review",
+        "orderedDish": "Jasmine Tea-Smoked Duck",
+        "date": "Nov 2026",
+        "rating": 5,
+        "visible": true
+      },
+      {
+        "id": "tst-2",
+        "quote": "Eighteen pleats held cleanly until the last drop of crab roe broth. Morning Dragon Well turned an ordinary Sunday lunch into a ritual we now repeat every month.",
+        "author": "Marguerite Delacroix",
+        "role": "Managing Editor, Table & Vessel",
+        "orderedDish": "Golden Crab Roe Xiaolongbao",
+        "date": "Dec 2026",
+        "rating": 5,
+        "visible": true
+      },
+      {
+        "id": "tst-3",
+        "quote": "Our team ordered directly from the kitchen for a late client supper. Every dish arrived steaming, balanced, and unmistakably composed—not a single shortcut anywhere.",
+        "author": "Samuel Okafor",
+        "role": "Partner, Northpoint Ventures",
+        "orderedDish": "Sesame & Black Vinegar Noodles",
+        "date": "Dec 2026",
+        "rating": 5,
+        "visible": true
+      }
+    ],
+    "gallery": [
+      {
+        "id": "gal-1",
+        "src": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "caption": "Main Courtyard Room — Limewash plaster & smoked walnut facing the misty bamboo garden.",
+        "shape": "leaf",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "gal-2",
+        "src": "/src/assets/images/dish_soup_dumplings_1797610725174.jpg",
+        "caption": "Golden Crab Roe Xiaolongbao — Eighteen-pleat silk wrappers folded to order.",
+        "shape": "circle",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "gal-3",
+        "src": "/src/assets/images/dish_tea_duck_1797610725811.jpg",
+        "caption": "Jasmine Tea-Smoked Duck — Camphor wood smoke, charred scallion, and plum reduction.",
+        "shape": "rounded",
+        "visible": true,
+        "order": 3
+      },
+      {
+        "id": "gal-4",
+        "src": "/src/assets/images/dish_hand_noodles_1797610725799.jpg",
+        "caption": "Hand-Pulled Silk Noodles — Stone-milled wheat ribbons in aged Zhenjiang black vinegar.",
+        "shape": "leaf",
+        "visible": true,
+        "order": 4
+      }
+    ],
+    "chefProfile": {
+      "name": "Chef Lin Wei-An",
+      "title": "Executive Chef & Culinary Director",
+      "experience": "19 Years Craft",
+      "specialization": "Suzhou Broth Clarification & Tea-Smoke Curing",
+      "signatureDish": "Jasmine Tea-Smoked Duck",
+      "bio": "Trained across traditional Suzhou tea houses and contemporary tasting kitchens in Hangzhou and Tokyo, Chef Lin composes every chapter around seasonal stillness, clean extraction, and unhurried hospitality.",
+      "imageUrl": "/src/assets/images/chef_portrait_editorial_1797610727004.jpg"
+    },
+    "mediaLibrary": [
+      {
+        "id": "med-1",
+        "name": "Hero Dining Spread",
+        "url": "/src/assets/images/hero_suyan_table_1797610723717.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-2",
+        "name": "Crab Roe Xiaolongbao",
+        "url": "/src/assets/images/dish_soup_dumplings_1797610725174.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-3",
+        "name": "Jasmine Tea-Smoked Duck",
+        "url": "/src/assets/images/dish_tea_duck_1797610725811.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-4",
+        "name": "Hand-Pulled Silk Noodles",
+        "url": "/src/assets/images/dish_hand_noodles_1797610725799.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-5",
+        "name": "Bamboo Courtyard Room",
+        "url": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-6",
+        "name": "Chef Lin Portrait",
+        "url": "/src/assets/images/chef_portrait_editorial_1797610727004.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      }
+    ]
+  },
+  "cmsDraft": {
+    "seoDefaultTitle": "Sù Yán 素言 — Contemporary Jiangnan Dining",
+    "seoDefaultDescription": "Quiet precision, botanical broths, wood-fired lacquered meats, and hand-folded silk dumplings from Suzhou & Hangzhou reimagined through contemporary Chinese architecture.",
+    "homepageSections": [
+      {
+        "id": "sec-hero",
+        "type": "hero",
+        "label": "Hero Showcase",
+        "eyebrow": "Jiangnan Gastronomy",
+        "title": "First light over warm porcelain and delicate steam.",
+        "subtitle": "Hand-folded eighteen-pleat dim sum, jasmine tea-smoked duck, and twelve-hour earthenware broths.",
+        "ctaLabel": "Reserve a Table",
+        "ctaTarget": "reserve",
+        "bgStyle": "canvas",
+        "layout": "split",
+        "imageUrl": "/src/assets/images/hero_suyan_table_1797610723717.jpg",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "sec-promo-banner",
+        "type": "promotional_banner",
+        "label": "Announcement Strip",
+        "eyebrow": "Seasonal Courtesy",
+        "title": "Autumn Tea-Smoked Feast",
+        "subtitle": "Use code SUYAN15 for 15% off your first online pickup or delivery order over $40.",
+        "ctaLabel": "Order Online",
+        "ctaTarget": "menu",
+        "bgStyle": "accent_tint",
+        "layout": "centered",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "sec-categories",
+        "type": "categories",
+        "label": "Circular Category Explorer",
+        "eyebrow": "01. Culinary Chapters",
+        "title": "Twelve rooms of Jiangnan flavor.",
+        "subtitle": "Browse seasonal chapters from delicate cold-smoked starters to single-mountain teas.",
+        "ctaLabel": "Full Menu",
+        "ctaTarget": "menu",
+        "bgStyle": "canvas",
+        "layout": "grid",
+        "visible": true,
+        "order": 3
+      },
+      {
+        "id": "sec-signatures",
+        "type": "signature_collection",
+        "label": "Signature Dishes & Flagship",
+        "eyebrow": "02. Chef’s Signatures",
+        "title": "Dishes shaped by smoke, broth, and silk pleats.",
+        "subtitle": "Hand-selected favorites ordered daily in our courtyard dining room and delivered warm.",
+        "ctaLabel": "Explore All Dishes",
+        "ctaTarget": "menu",
+        "bgStyle": "surface",
+        "layout": "grid",
+        "visible": true,
+        "order": 4
+      },
+      {
+        "id": "sec-philosophy",
+        "type": "chef_intro",
+        "label": "Radial Culinary Philosophy",
+        "eyebrow": "03. Culinary Philosophy",
+        "title": "Four disciplines orbiting one calm table.",
+        "subtitle": "Clay broth clarification, jasmine smoke curing, eighteen-pleat folding, and 78°C tea pairing.",
+        "bgStyle": "canvas",
+        "layout": "radial",
+        "imageUrl": "/src/assets/images/chef_portrait_editorial_1797610727004.jpg",
+        "visible": true,
+        "order": 5
+      },
+      {
+        "id": "sec-offers",
+        "type": "featured_dishes",
+        "label": "Seasonal Offers & Experiences",
+        "eyebrow": "04. Seasonal Privileges",
+        "title": "Curated courting offers & private rooms.",
+        "subtitle": "From online pickup privileges to acoustic walnut private dining salons.",
+        "ctaLabel": "Reserve Courtyard",
+        "ctaTarget": "reserve",
+        "bgStyle": "surface",
+        "layout": "grid",
+        "visible": true,
+        "order": 6
+      },
+      {
+        "id": "sec-testimonials",
+        "type": "testimonials",
+        "label": "Guest Voices",
+        "eyebrow": "05. Guest Voices",
+        "title": "Notes left beside empty tea cups.",
+        "subtitle": "Verified reflections from critics, designers, and returning courtyard guests.",
+        "bgStyle": "canvas",
+        "layout": "grid",
+        "visible": true,
+        "order": 7
+      },
+      {
+        "id": "sec-contact",
+        "type": "contact",
+        "label": "Visit, Hours & FAQ",
+        "eyebrow": "06. Visit & Concierge",
+        "title": "Find quiet in Jackson Square.",
+        "subtitle": "Hours, address, private salon inquiries, and frequently asked questions.",
+        "ctaLabel": "Book a Table",
+        "ctaTarget": "reserve",
+        "bgStyle": "surface",
+        "layout": "split",
+        "visible": true,
+        "order": 8
+      }
+    ],
+    "pages": [
+      {
+        "id": "pg-home",
+        "slug": "home",
+        "title": "Home",
+        "navLabel": "Home",
+        "metaTitle": "Sù Yán 素言 — Contemporary Jiangnan Dining",
+        "metaDescription": "Fine Chinese dining, dim sum, tea-smoked duck, and online ordering in Jackson Square, San Francisco.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "Sù Yán Courtyard",
+        "heroSubtitle": "Managed dynamically via the Homepage Builder.",
+        "bodyText": "Homepage sections are assembled directly in the Homepage Builder.",
+        "layout": "editorial",
+        "updatedAt": "2026-12-17T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-story",
+        "slug": "story",
+        "title": "Our Story",
+        "navLabel": "Our Story",
+        "metaTitle": "Our Story — Sù Yán",
+        "metaDescription": "Four generations of Jiangnan home cooking and tea-house hospitality in San Francisco.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "A quiet conversation between Suzhou tradition and contemporary calm.",
+        "heroSubtitle": "Founded in Jackson Square, Sù Yán translates four generations of Jiangnan home cooking and tea-house hospitality into an intimate architectural sanctuary.",
+        "heroImageUrl": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "bodyText": "We cure duck breasts for forty-eight hours, clarify clay broths overnight, and pair every table with pre-Qingming Dragon Well steeped at exact temperatures.",
+        "layout": "editorial",
+        "updatedAt": "2026-12-16T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-menu",
+        "slug": "menu",
+        "title": "Menu",
+        "navLabel": "Menu",
+        "metaTitle": "Seasonal Menu — Sù Yán",
+        "metaDescription": "Explore 24 signature Jiangnan dishes across 12 curated culinary chapters.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "Twelve chapters of Jiangnan craft.",
+        "heroSubtitle": "Filter by culinary chapter, dietary note, or spice level. Customize portions and tea pairings inline.",
+        "bodyText": "All dishes are prepared fresh daily with seasonal Pacific produce and heritage Chinese pantry ingredients.",
+        "layout": "centered",
+        "updatedAt": "2026-12-17T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-reserve",
+        "slug": "reserve",
+        "title": "Reservations",
+        "navLabel": "Reservations",
+        "metaTitle": "Reserve a Table — Sù Yán",
+        "metaDescription": "Book the Bamboo Courtyard, Main Room, Tea Counter, or Private Salon.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": true,
+        "heroTitle": "Reserve your quiet hour.",
+        "heroSubtitle": "Select your preferred date, seating window, and dining room atmosphere.",
+        "heroImageUrl": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "bodyText": "For parties larger than 12 or bespoke banquet tastings, please reach our concierge desk.",
+        "layout": "split",
+        "updatedAt": "2026-12-15T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-offers",
+        "slug": "offers",
+        "title": "Special Offers",
+        "navLabel": "Offers",
+        "metaTitle": "Seasonal Offers & Dining Privileges — Sù Yán",
+        "metaDescription": "Current dining privileges, online order codes, and seasonal tasting menus.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Seasonal privileges & tasting invitations.",
+        "heroSubtitle": "Enjoy complimentary tea rituals, online pickup savings, and harvest family feasts.",
+        "heroImageUrl": "/src/assets/images/dish_tea_duck_1797610725811.jpg",
+        "bodyText": "Present code SUYAN15 for 15% off your first online order above $40, TEAHOUSE12 for $12 off lunch orders above $60, or HARVEST20 for 20% off family feasts above $140.",
+        "layout": "editorial",
+        "updatedAt": "2026-12-14T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-gallery",
+        "slug": "gallery",
+        "title": "Gallery",
+        "navLabel": "Gallery",
+        "metaTitle": "Visual Gallery — Sù Yán",
+        "metaDescription": "Photography of our dishes, plaster dining rooms, and culinary craft.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Light, steam, porcelain, and timber.",
+        "heroSubtitle": "A quiet archive of rooms, plates, and morning rituals.",
+        "heroImageUrl": "/src/assets/images/hero_suyan_table_1797610723717.jpg",
+        "bodyText": "Every image reflects seasonal daylight shifting gently through our bamboo courtyard.",
+        "layout": "centered",
+        "updatedAt": "2026-12-13T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-contact",
+        "slug": "contact",
+        "title": "Contact",
+        "navLabel": "Contact",
+        "metaTitle": "Contact & Hours — Sù Yán",
+        "metaDescription": "Visit Sù Yán in Jackson Square, San Francisco.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Concierge & Private Dining Desk.",
+        "heroSubtitle": "428 Waverly Courtyard, Jackson Square, San Francisco, CA 94111.",
+        "bodyText": "Reach our host desk daily for private salons, allergy notes, corporate gifting, and tea tastings.",
+        "layout": "split",
+        "updatedAt": "2026-12-13T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-faq",
+        "slug": "faq",
+        "title": "FAQ",
+        "navLabel": "FAQ",
+        "metaTitle": "Frequently Asked Questions — Sù Yán",
+        "metaDescription": "Dietary accommodations, parking, reservations, and delivery questions.",
+        "published": true,
+        "isCustom": true,
+        "showInNav": false,
+        "heroTitle": "Guest Guide & Questions.",
+        "heroSubtitle": "Everything to know before visiting our dining room or ordering directly.",
+        "bodyText": "We welcome vegan, vegetarian, and gluten-free preferences across our menu. Thermal delivery covers a 6-mile radius with complimentary shipping over $85.",
+        "layout": "centered",
+        "updatedAt": "2026-12-12T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      },
+      {
+        "id": "pg-food-details",
+        "slug": "food-details",
+        "title": "Food Details Template",
+        "navLabel": "Dish Details",
+        "metaTitle": "Dish Details — Sù Yán",
+        "metaDescription": "Detailed story, allergens, pairings, and customization options.",
+        "published": true,
+        "isCustom": false,
+        "showInNav": false,
+        "heroTitle": "Dish Detail Experience",
+        "heroSubtitle": "Displays origin notes, dietary tags, spice levels, and add-ons.",
+        "bodyText": "Individual dishes render inside our circular-first culinary detail modal.",
+        "layout": "split",
+        "updatedAt": "2026-12-11T17:10:51.249Z",
+        "updatedBy": "Super Admin"
+      }
+    ],
+    "header": {
+      "logoText": "Sù Yán",
+      "chineseName": "素言",
+      "tagline": "Jiangnan Dining",
+      "ctaLabel": "Reserve",
+      "ctaTarget": "reserve",
+      "sticky": true,
+      "showSearch": true,
+      "showAtmosphereSelector": true,
+      "showAccount": true,
+      "showCart": true,
+      "showMegaMenu": true,
+      "navItems": [
+        {
+          "id": "nav-home",
+          "label": "Home",
+          "target": "home",
+          "kind": "route",
+          "visible": true,
+          "order": 1
+        },
+        {
+          "id": "nav-menu",
+          "label": "Menu",
+          "target": "menu",
+          "kind": "route",
+          "visible": true,
+          "order": 2
+        },
+        {
+          "id": "nav-story",
+          "label": "Our Story",
+          "target": "story",
+          "kind": "route",
+          "visible": true,
+          "order": 3
+        },
+        {
+          "id": "nav-reserve",
+          "label": "Reservations",
+          "target": "reserve",
+          "kind": "route",
+          "visible": true,
+          "order": 4
+        },
+        {
+          "id": "nav-offers",
+          "label": "Offers",
+          "target": "offers",
+          "kind": "page",
+          "visible": false,
+          "order": 5
+        }
+      ]
+    },
+    "footer": {
+      "description": "Contemporary Jiangnan & Tea-House Gastronomy in Jackson Square, San Francisco.",
+      "copyright": "© 2026 Sù Yán Dining Group. All rights reserved.",
+      "showNewsletter": true,
+      "showPaymentIcons": true,
+      "socialLinks": [
+        {
+          "label": "Instagram",
+          "url": "https://instagram.com"
+        },
+        {
+          "label": "RedNote",
+          "url": "https://xiaohongshu.com"
+        },
+        {
+          "label": "Journal",
+          "url": "#story"
+        }
+      ],
+      "columns": [
+        {
+          "id": "col-explore",
+          "title": "Explore",
+          "links": [
+            {
+              "label": "Home",
+              "target": "home"
+            },
+            {
+              "label": "Seasonal Menu",
+              "target": "menu"
+            },
+            {
+              "label": "Our Story",
+              "target": "story"
+            },
+            {
+              "label": "Reservations",
+              "target": "reserve"
+            }
+          ]
+        },
+        {
+          "id": "col-guest",
+          "title": "Guest Services",
+          "links": [
+            {
+              "label": "Special Offers",
+              "target": "page:offers"
+            },
+            {
+              "label": "Gallery",
+              "target": "page:gallery"
+            },
+            {
+              "label": "Contact & Hours",
+              "target": "page:contact"
+            },
+            {
+              "label": "FAQ",
+              "target": "page:faq"
+            }
+          ]
+        }
+      ]
+    },
+    "popup": {
+      "enabled": false,
+      "title": "Autumn Tea & Dim Sum Privilege",
+      "subtitle": "Join our courtyard journal for seasonal tasting invitations and 15% off your first online order.",
+      "couponCode": "SUYAN15",
+      "ctaLabel": "Explore Seasonal Menu",
+      "ctaTarget": "menu",
+      "delaySeconds": 6,
+      "imageUrl": "/src/assets/images/dish_soup_dumplings_1797610725174.jpg"
+    },
+    "testimonials": [
+      {
+        "id": "tst-1",
+        "quote": "Rarely does a dining room understand restraint this well. The tea-smoked duck arrived beneath camphor smoke just as evening light shifted to amber across the plaster wall.",
+        "author": "Kenji Takahashi",
+        "role": "Architecture Critic, Pacific Design Review",
+        "orderedDish": "Jasmine Tea-Smoked Duck",
+        "date": "Nov 2026",
+        "rating": 5,
+        "visible": true
+      },
+      {
+        "id": "tst-2",
+        "quote": "Eighteen pleats held cleanly until the last drop of crab roe broth. Morning Dragon Well turned an ordinary Sunday lunch into a ritual we now repeat every month.",
+        "author": "Marguerite Delacroix",
+        "role": "Managing Editor, Table & Vessel",
+        "orderedDish": "Golden Crab Roe Xiaolongbao",
+        "date": "Dec 2026",
+        "rating": 5,
+        "visible": true
+      },
+      {
+        "id": "tst-3",
+        "quote": "Our team ordered directly from the kitchen for a late client supper. Every dish arrived steaming, balanced, and unmistakably composed—not a single shortcut anywhere.",
+        "author": "Samuel Okafor",
+        "role": "Partner, Northpoint Ventures",
+        "orderedDish": "Sesame & Black Vinegar Noodles",
+        "date": "Dec 2026",
+        "rating": 5,
+        "visible": true
+      }
+    ],
+    "gallery": [
+      {
+        "id": "gal-1",
+        "src": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "caption": "Main Courtyard Room — Limewash plaster & smoked walnut facing the misty bamboo garden.",
+        "shape": "leaf",
+        "visible": true,
+        "order": 1
+      },
+      {
+        "id": "gal-2",
+        "src": "/src/assets/images/dish_soup_dumplings_1797610725174.jpg",
+        "caption": "Golden Crab Roe Xiaolongbao — Eighteen-pleat silk wrappers folded to order.",
+        "shape": "circle",
+        "visible": true,
+        "order": 2
+      },
+      {
+        "id": "gal-3",
+        "src": "/src/assets/images/dish_tea_duck_1797610725811.jpg",
+        "caption": "Jasmine Tea-Smoked Duck — Camphor wood smoke, charred scallion, and plum reduction.",
+        "shape": "rounded",
+        "visible": true,
+        "order": 3
+      },
+      {
+        "id": "gal-4",
+        "src": "/src/assets/images/dish_hand_noodles_1797610725799.jpg",
+        "caption": "Hand-Pulled Silk Noodles — Stone-milled wheat ribbons in aged Zhenjiang black vinegar.",
+        "shape": "leaf",
+        "visible": true,
+        "order": 4
+      }
+    ],
+    "chefProfile": {
+      "name": "Chef Lin Wei-An",
+      "title": "Executive Chef & Culinary Director",
+      "experience": "19 Years Craft",
+      "specialization": "Suzhou Broth Clarification & Tea-Smoke Curing",
+      "signatureDish": "Jasmine Tea-Smoked Duck",
+      "bio": "Trained across traditional Suzhou tea houses and contemporary tasting kitchens in Hangzhou and Tokyo, Chef Lin composes every chapter around seasonal stillness, clean extraction, and unhurried hospitality.",
+      "imageUrl": "/src/assets/images/chef_portrait_editorial_1797610727004.jpg"
+    },
+    "mediaLibrary": [
+      {
+        "id": "med-1",
+        "name": "Hero Dining Spread",
+        "url": "/src/assets/images/hero_suyan_table_1797610723717.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-2",
+        "name": "Crab Roe Xiaolongbao",
+        "url": "/src/assets/images/dish_soup_dumplings_1797610725174.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-3",
+        "name": "Jasmine Tea-Smoked Duck",
+        "url": "/src/assets/images/dish_tea_duck_1797610725811.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-4",
+        "name": "Hand-Pulled Silk Noodles",
+        "url": "/src/assets/images/dish_hand_noodles_1797610725799.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-5",
+        "name": "Bamboo Courtyard Room",
+        "url": "/src/assets/images/interior_dining_room_1797610726746.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      },
+      {
+        "id": "med-6",
+        "name": "Chef Lin Portrait",
+        "url": "/src/assets/images/chef_portrait_editorial_1797610727004.jpg",
+        "mime": "image/jpeg",
+        "uploadedAt": "2026-12-08T17:10:51.249Z"
+      }
+    ]
+  },
+  "designPublished": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Manrope",
+    "cardVariant": "elevated",
+    "cardRadius": 34,
+    "buttonRadius": 999,
+    "imageStyle": "mixed",
+    "decorativeRings": true,
+    "animationsEnabled": true,
+    "sectionSpacing": "comfortable",
+    "shadowIntensity": "subtle",
+    "activePreset": "Jiangnan Botanical",
+    "themes": {
+      "morning": {
+        "bgCanvas": "#f5f3ee",
+        "bgSurface": "#ece8df",
+        "bgElevated": "#fcfbf8",
+        "inkPrimary": "#182723",
+        "inkSecondary": "#465852",
+        "inkMuted": "#687972",
+        "accentPrimary": "#214e3f",
+        "accentHover": "#193c30",
+        "accentOnPrimary": "#f7f5f0",
+        "accentTint": "#e3eae6",
+        "borderHairline": "#d9d3c6",
+        "borderStrong": "#b8b1a2",
+        "navSolid": "#f5f3ee",
+        "isDark": false,
+        "heroTitle": "First light over warm porcelain and delicate steam.",
+        "heroSubtitle": "Morning dim sum folded to eighteen pleats, pre-Qingming Dragon Well steeped at seventy-eight degrees, and crystal lotus broths drawn slowly through the night.",
+        "serviceCallout": "Morning Tea & Dim Sum Service begins 10:30 AM Sunday · 11:30 AM Tue–Sat",
+        "heroOverlayOpacity": 0.38
+      },
+      "afternoon": {
+        "bgCanvas": "#f4efe6",
+        "bgSurface": "#e9dfd0",
+        "bgElevated": "#fdfaf4",
+        "inkPrimary": "#2d241e",
+        "inkSecondary": "#5b4b40",
+        "inkMuted": "#786659",
+        "accentPrimary": "#a94426",
+        "accentHover": "#8d361c",
+        "accentOnPrimary": "#fdfaf4",
+        "accentTint": "#f2e4dd",
+        "borderHairline": "#d9cbb9",
+        "borderStrong": "#baa894",
+        "navSolid": "#f4efe6",
+        "isDark": false,
+        "heroTitle": "Sunlit limestone, toasted sesame, and roaring wok hei.",
+        "heroSubtitle": "Midday tables gather around glossy hand-pulled wheat ribbons, crisp-bottomed wagyu shengjianbao, and heirloom fried rice perfumed with wild olive leaf.",
+        "serviceCallout": "Express Courtyard Lunch & Online Pickup active now",
+        "heroOverlayOpacity": 0.38
+      },
+      "evening": {
+        "bgCanvas": "#1c1419",
+        "bgSurface": "#271c22",
+        "bgElevated": "#2f2229",
+        "inkPrimary": "#f6ebe0",
+        "inkSecondary": "#cfbda9",
+        "inkMuted": "#9f8b7d",
+        "accentPrimary": "#cf8250",
+        "accentHover": "#dd9464",
+        "accentOnPrimary": "#1a1115",
+        "accentTint": "#36262e",
+        "borderHairline": "#3f2f37",
+        "borderStrong": "#5b444f",
+        "navSolid": "#1c1419",
+        "isDark": true,
+        "heroTitle": "Amber dusk settling across lacquered duck and smoked plum.",
+        "heroSubtitle": "As bamboo shadows lengthen over the courtyard pond, camphor smoke lifts from our forty-eight-hour duck beneath soft alabaster pendants.",
+        "serviceCallout": "Golden Hour Tasting seating 5:00 PM – 7:30 PM",
+        "heroOverlayOpacity": 0.42
+      },
+      "night": {
+        "bgCanvas": "#0b1211",
+        "bgSurface": "#121d1b",
+        "bgElevated": "#172523",
+        "inkPrimary": "#eef1ee",
+        "inkSecondary": "#aeb9b4",
+        "inkMuted": "#788882",
+        "accentPrimary": "#d5b882",
+        "accentHover": "#e2c99a",
+        "accentOnPrimary": "#0e1614",
+        "accentTint": "#1f2e2b",
+        "borderHairline": "#233431",
+        "borderStrong": "#384e4a",
+        "navSolid": "#0b1211",
+        "isDark": true,
+        "heroTitle": "Midnight quiet carved from slate, celadon, and aged Shaoxing.",
+        "heroSubtitle": "An intimate nocturnal dining room for slow-braised short rib, black-pepper Miyazaki ribeye, and ten-year Huadiao wine poured beside misty glass.",
+        "serviceCallout": "Late Courtyard Supper served until 11:00 PM Friday & Saturday",
+        "heroOverlayOpacity": 0.46
+      }
+    }
+  },
+  "designDraft": {
+    "displayFont": "Cormorant Garamond",
+    "bodyFont": "Manrope",
+    "cardVariant": "elevated",
+    "cardRadius": 34,
+    "buttonRadius": 999,
+    "imageStyle": "mixed",
+    "decorativeRings": true,
+    "animationsEnabled": true,
+    "sectionSpacing": "comfortable",
+    "shadowIntensity": "subtle",
+    "activePreset": "Jiangnan Botanical",
+    "themes": {
+      "morning": {
+        "bgCanvas": "#f5f3ee",
+        "bgSurface": "#ece8df",
+        "bgElevated": "#fcfbf8",
+        "inkPrimary": "#182723",
+        "inkSecondary": "#465852",
+        "inkMuted": "#687972",
+        "accentPrimary": "#214e3f",
+        "accentHover": "#193c30",
+        "accentOnPrimary": "#f7f5f0",
+        "accentTint": "#e3eae6",
+        "borderHairline": "#d9d3c6",
+        "borderStrong": "#b8b1a2",
+        "navSolid": "#f5f3ee",
+        "isDark": false,
+        "heroTitle": "First light over warm porcelain and delicate steam.",
+        "heroSubtitle": "Morning dim sum folded to eighteen pleats, pre-Qingming Dragon Well steeped at seventy-eight degrees, and crystal lotus broths drawn slowly through the night.",
+        "serviceCallout": "Morning Tea & Dim Sum Service begins 10:30 AM Sunday · 11:30 AM Tue–Sat",
+        "heroOverlayOpacity": 0.38
+      },
+      "afternoon": {
+        "bgCanvas": "#f4efe6",
+        "bgSurface": "#e9dfd0",
+        "bgElevated": "#fdfaf4",
+        "inkPrimary": "#2d241e",
+        "inkSecondary": "#5b4b40",
+        "inkMuted": "#786659",
+        "accentPrimary": "#a94426",
+        "accentHover": "#8d361c",
+        "accentOnPrimary": "#fdfaf4",
+        "accentTint": "#f2e4dd",
+        "borderHairline": "#d9cbb9",
+        "borderStrong": "#baa894",
+        "navSolid": "#f4efe6",
+        "isDark": false,
+        "heroTitle": "Sunlit limestone, toasted sesame, and roaring wok hei.",
+        "heroSubtitle": "Midday tables gather around glossy hand-pulled wheat ribbons, crisp-bottomed wagyu shengjianbao, and heirloom fried rice perfumed with wild olive leaf.",
+        "serviceCallout": "Express Courtyard Lunch & Online Pickup active now",
+        "heroOverlayOpacity": 0.38
+      },
+      "evening": {
+        "bgCanvas": "#1c1419",
+        "bgSurface": "#271c22",
+        "bgElevated": "#2f2229",
+        "inkPrimary": "#f6ebe0",
+        "inkSecondary": "#cfbda9",
+        "inkMuted": "#9f8b7d",
+        "accentPrimary": "#cf8250",
+        "accentHover": "#dd9464",
+        "accentOnPrimary": "#1a1115",
+        "accentTint": "#36262e",
+        "borderHairline": "#3f2f37",
+        "borderStrong": "#5b444f",
+        "navSolid": "#1c1419",
+        "isDark": true,
+        "heroTitle": "Amber dusk settling across lacquered duck and smoked plum.",
+        "heroSubtitle": "As bamboo shadows lengthen over the courtyard pond, camphor smoke lifts from our forty-eight-hour duck beneath soft alabaster pendants.",
+        "serviceCallout": "Golden Hour Tasting seating 5:00 PM – 7:30 PM",
+        "heroOverlayOpacity": 0.42
+      },
+      "night": {
+        "bgCanvas": "#0b1211",
+        "bgSurface": "#121d1b",
+        "bgElevated": "#172523",
+        "inkPrimary": "#eef1ee",
+        "inkSecondary": "#aeb9b4",
+        "inkMuted": "#788882",
+        "accentPrimary": "#d5b882",
+        "accentHover": "#e2c99a",
+        "accentOnPrimary": "#0e1614",
+        "accentTint": "#1f2e2b",
+        "borderHairline": "#233431",
+        "borderStrong": "#384e4a",
+        "navSolid": "#0b1211",
+        "isDark": true,
+        "heroTitle": "Midnight quiet carved from slate, celadon, and aged Shaoxing.",
+        "heroSubtitle": "An intimate nocturnal dining room for slow-braised short rib, black-pepper Miyazaki ribeye, and ten-year Huadiao wine poured beside misty glass.",
+        "serviceCallout": "Late Courtyard Supper served until 11:00 PM Friday & Saturday",
+        "heroOverlayOpacity": 0.46
+      }
+    }
+  },
+  "cmsVersions": [],
+  "cmsVersionCounter": 1,
+  "notifications": [
+    {
+      "id": "ntf-1",
+      "type": "inventory",
+      "title": "Low stock: Dungeness Crab Roe",
+      "message": "4.5 kg remaining (below 5 kg threshold).",
+      "read": false,
+      "createdAt": "2026-12-18T17:10:51.250Z",
+      "linkTab": "inventory"
+    },
+    {
+      "id": "ntf-2",
+      "type": "inventory",
+      "title": "Low stock: Miyazaki A5 Strip Loin",
+      "message": "3.2 kg remaining (below 4 kg threshold).",
+      "read": false,
+      "createdAt": "2026-12-18T17:10:51.250Z",
+      "linkTab": "inventory"
+    },
+    {
+      "id": "ntf-3",
+      "type": "review",
+      "title": "New review awaiting moderation",
+      "message": "Elena Vance rated Crisp Wagyu Shengjianbao 4/5.",
+      "read": false,
+      "createdAt": "2026-12-18T17:10:51.250Z",
+      "linkTab": "reviews"
+    }
+  ],
+  "notificationPrefs": {
+    "newOrders": true,
+    "cancelledOrders": true,
+    "newReservations": true,
+    "lowInventory": true,
+    "reviews": true,
+    "refunds": true
+  },
+  "auditLogs": [
+    {
+      "id": "log-1",
+      "actorEmail": "system@suyandining.com",
+      "actorRole": "super_admin",
+      "action": "BOOTSTRAP",
+      "resource": "CMS & Design",
+      "detail": "Initialized Sù Yán dynamic CMS, 4 time-based themes, and operations schema.",
+      "createdAt": "2026-12-17T17:10:51.250Z"
+    }
+  ],
+  "dashboardWidgets": [
+    {
+      "id": "revenue_overview",
+      "title": "Gross Revenue",
+      "size": "sm",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "today_orders",
+      "title": "Orders Volume",
+      "size": "sm",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "pending_orders",
+      "title": "Active Kitchen Queue",
+      "size": "sm",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "active_reservations",
+      "title": "Active Reservations",
+      "size": "sm",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "sales_chart",
+      "title": "Revenue & Expense Trend",
+      "size": "lg",
+      "visible": true,
+      "order": 5
+    },
+    {
+      "id": "order_status",
+      "title": "Order Status Distribution",
+      "size": "md",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "popular_dishes",
+      "title": "Best-Selling Dishes",
+      "size": "md",
+      "visible": true,
+      "order": 7
+    },
+    {
+      "id": "recent_transactions",
+      "title": "Recent Transactions",
+      "size": "lg",
+      "visible": true,
+      "order": 8
+    },
+    {
+      "id": "low_stock",
+      "title": "Low-Stock Inventory Alerts",
+      "size": "md",
+      "visible": true,
+      "order": 9
+    },
+    {
+      "id": "recent_reviews",
+      "title": "Recent Guest Reviews",
+      "size": "md",
+      "visible": true,
+      "order": 10
+    },
+    {
+      "id": "customer_activity",
+      "title": "Customer Snapshot",
+      "size": "md",
+      "visible": false,
+      "order": 11
+    },
+    {
+      "id": "business_performance",
+      "title": "Profit & Margin Summary",
+      "size": "lg",
+      "visible": false,
+      "order": 12
+    }
+  ]
+}

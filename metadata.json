@@ -1,0 +1,6 @@
+{
+  "name": "Sù Yán — Contemporary Jiangnan Dining",
+  "description": "Award-winning contemporary Chinese dining platform featuring dynamic time-based visual theming, interactive culinary discovery, online ordering, table reservations, customer accounts, and a full-stack restaurant management studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

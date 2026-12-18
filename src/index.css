@@ -1,0 +1,232 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", "Noto Serif SC", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-sc: "Noto Serif SC", "Cormorant Garamond", serif;
+}
+
+/* ==========================================================================
+   SÙ YÁN DYNAMIC TIME-BASED DESIGN TOKEN ENGINE
+   Four art-directed visual atmospheres:
+   - morning   (05:00 – 11:59): Celadon Mist
+   - afternoon (12:00 – 16:59): Kiln & Apricot
+   - evening   (17:00 – 19:59): Oolong Dusk
+   - night     (20:00 – 04:59): Ink & Jade Nocturne
+   ========================================================================== */
+
+:root,
+[data-atmosphere="morning"] {
+  --bg-canvas: #f5f3ee;
+  --bg-surface: #eceee8;
+  --bg-elevated: #faf9f6;
+  --ink-primary: #182723;
+  --ink-secondary: #3c4f49;
+  --ink-muted: #5d6e68;
+  --border-hairline: #d3dad3;
+  --border-strong: #b6c2b8;
+  --accent-primary: #214e3f;
+  --accent-primary-hover: #193c30;
+  --accent-on-primary: #f6f4ef;
+  --accent-secondary: #b97d60;
+  --accent-tint: rgba(33, 78, 63, 0.08);
+  --nav-solid: rgba(245, 243, 238, 0.92);
+  --scrim-hero: linear-gradient(105deg, rgba(19, 32, 28, 0.72) 0%, rgba(19, 32, 28, 0.36) 52%, rgba(19, 32, 28, 0.14) 100%);
+  --ambient-glow: radial-gradient(circle at 18% 12%, rgba(169, 198, 181, 0.28), transparent 55%);
+  --card-shadow: 0 24px 60px -32px rgba(24, 39, 35, 0.22);
+  --theme-is-dark: 0;
+}
+
+[data-atmosphere="afternoon"] {
+  --bg-canvas: #f4efe6;
+  --bg-surface: #e9e0d2;
+  --bg-elevated: #fbf8f2;
+  --ink-primary: #241d17;
+  --ink-secondary: #4e4238;
+  --ink-muted: #6c5f52;
+  --border-hairline: #d6cab8;
+  --border-strong: #bca992;
+  --accent-primary: #a94426;
+  --accent-primary-hover: #8d371d;
+  --accent-on-primary: #fbf7f0;
+  --accent-secondary: #5a633e;
+  --accent-tint: rgba(169, 68, 38, 0.09);
+  --nav-solid: rgba(244, 239, 230, 0.92);
+  --scrim-hero: linear-gradient(105deg, rgba(32, 21, 14, 0.76) 0%, rgba(32, 21, 14, 0.38) 54%, rgba(32, 21, 14, 0.16) 100%);
+  --ambient-glow: radial-gradient(circle at 82% 16%, rgba(214, 134, 92, 0.24), transparent 52%);
+  --card-shadow: 0 24px 60px -32px rgba(36, 29, 23, 0.24);
+  --theme-is-dark: 0;
+}
+
+[data-atmosphere="evening"] {
+  --bg-canvas: #1c1419;
+  --bg-surface: #261b22;
+  --bg-elevated: #2f222a;
+  --ink-primary: #f4ede3;
+  --ink-secondary: #d4c5c4;
+  --ink-muted: #aa969b;
+  --border-hairline: #3e2d38;
+  --border-strong: #5b4351;
+  --accent-primary: #cf8250;
+  --accent-primary-hover: #e09562;
+  --accent-on-primary: #1a1216;
+  --accent-secondary: #dfc498;
+  --accent-tint: rgba(207, 130, 80, 0.14);
+  --nav-solid: rgba(28, 20, 25, 0.9);
+  --scrim-hero: linear-gradient(105deg, rgba(22, 13, 18, 0.84) 0%, rgba(22, 13, 18, 0.48) 55%, rgba(22, 13, 18, 0.24) 100%);
+  --ambient-glow: radial-gradient(circle at 75% 18%, rgba(207, 130, 80, 0.2), transparent 56%);
+  --card-shadow: 0 28px 70px -32px rgba(6, 3, 5, 0.65);
+  --theme-is-dark: 1;
+}
+
+[data-atmosphere="night"] {
+  --bg-canvas: #0b1211;
+  --bg-surface: #121c1a;
+  --bg-elevated: #182522;
+  --ink-primary: #ece9e1;
+  --ink-secondary: #c5ccc8;
+  --ink-muted: #8ea09a;
+  --border-hairline: #21322e;
+  --border-strong: #354c46;
+  --accent-primary: #d5b882;
+  --accent-primary-hover: #e2ca9a;
+  --accent-on-primary: #0b1211;
+  --accent-secondary: #438472;
+  --accent-tint: rgba(213, 184, 130, 0.12);
+  --nav-solid: rgba(11, 18, 17, 0.92);
+  --scrim-hero: linear-gradient(105deg, rgba(7, 13, 12, 0.88) 0%, rgba(7, 13, 12, 0.56) 54%, rgba(7, 13, 12, 0.3) 100%);
+  --ambient-glow: radial-gradient(circle at 22% 14%, rgba(67, 132, 114, 0.2), transparent 52%);
+  --card-shadow: 0 30px 75px -32px rgba(0, 0, 0, 0.78);
+  --theme-is-dark: 1;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  transition: background-color 650ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 550ms cubic-bezier(0.16, 1, 0.3, 1);
+  overflow-x: hidden;
+}
+
+.atmosphere-transition {
+  transition: background-color 650ms cubic-bezier(0.16, 1, 0.3, 1),
+    color 550ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 550ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sc {
+  font-family: var(--font-sc);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Sculptural Circular & Organic Shape System */
+.shape-leaf {
+  border-radius: 44px 14px 44px 14px;
+}
+
+.shape-leaf-alt {
+  border-radius: 14px 44px 14px 44px;
+}
+
+.shape-pebble {
+  border-radius: 56% 44% 48% 52% / 50% 44% 56% 50%;
+}
+
+.shape-panel {
+  border-radius: 28px;
+}
+
+.shape-panel-lg {
+  border-radius: 38px;
+}
+
+.glass-capsule {
+  background: color-mix(in srgb, var(--nav-solid) 86%, transparent);
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  box-shadow: 0 14px 42px -18px rgba(0, 0, 0, 0.24);
+}
+
+.glass-hero-capsule {
+  background: rgba(16, 22, 20, 0.42);
+  backdrop-filter: blur(16px) saturate(135%);
+  -webkit-backdrop-filter: blur(16px) saturate(135%);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 18px 46px -20px rgba(0, 0, 0, 0.45);
+}
+
+@keyframes orbit-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-orbit-slow {
+  animation: orbit-slow 32s linear infinite;
+}
+
+.animate-orbit-reverse {
+  animation: orbit-slow 46s linear infinite reverse;
+}
+
+.concentric-ring {
+  border-radius: 9999px;
+  border: 1px solid color-mix(in srgb, var(--border-strong) 55%, transparent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}
