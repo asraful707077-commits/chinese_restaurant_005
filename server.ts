@@ -13,6 +13,7 @@ import {
 } from './server/enterpriseRoutes.ts';
 import type { AdminRole, Order, Reservation, UserProfile, AdminDashboardData } from './src/types.ts';
 
+const IS_VERCEL = Boolean(process.env.VERCEL || process.env.VERCEL_ENV);
 const PORT = Number(process.env.PORT || 3000);
 const SESSION_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
 
@@ -221,7 +222,7 @@ function escapeCsvCell(value: string | number | undefined): string {
 // EXPRESS APP SETUP
 // =============================================================================
 
-async function startServer() {
+function createApp() {
   const app = express();
   app.disable('x-powered-by');
   app.use(express.json({ limit: '8mb' }));
@@ -1154,6 +1155,12 @@ async function startServer() {
   // Register enterprise RBAC, Analytics, CMS, Design, Inventory, Finance & Logs routes
   registerEnterpriseRoutes(app, { requireAdmin, hashPassword, escapeCsvCell });
 
+  return app;
+}
+
+export const app = createApp();
+
+export async function startServer() {
   // ---------------------------------------------------------------------------
   // STATIC / VITE MIDDLEWARE
   // ---------------------------------------------------------------------------
@@ -1179,7 +1186,17 @@ async function startServer() {
   });
 }
 
-startServer().catch((err) => {
-  console.error('Failed to start server:', err);
-  process.exit(1);
-});
+const isMainModule =
+  typeof process !== 'undefined' &&
+  Array.isArray(process.argv) &&
+  Boolean(process.argv[1]) &&
+  (process.argv[1].endsWith('server.ts') || process.argv[1].endsWith('server.js'));
+
+if (!IS_VERCEL && isMainModule) {
+  startServer().catch((err) => {
+    console.error('Failed to start server:', err);
+    process.exit(1);
+  });
+}
+
+export default app;
